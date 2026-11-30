@@ -12,11 +12,11 @@
   "value": []
  },
  "citation:BioDataFuse/pyBiodatafuse/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:BioDataFuse/pyBiodatafuse/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "file": "https://github.com/BioDataFuse/pyBiodatafuse/blob/HEAD/CITATION.cff",
@@ -61,63 +61,63 @@
   ]
  },
  "citation:BioDataFuse/pyBiodatafuse/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:VHP4Safety/AOP-Suite/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:VHP4Safety/AOP-Suite/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:VHP4Safety/AOP-Suite/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:VHP4Safety/virtual-human-platform/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:VHP4Safety/virtual-human-platform/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:VHP4Safety/virtual-human-platform/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:bridgedb/docker/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:bridgedb/docker/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:bridgedb/docker/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:cnvpathwayatlas/cnv-website/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:cnvpathwayatlas/cnv-website/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:cnvpathwayatlas/cnv-website/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:enanomapper/ontologies/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:enanomapper/ontologies/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "file": "https://github.com/enanomapper/ontologies/blob/HEAD/CITATION.cff",
@@ -132,39 +132,39 @@
   ]
  },
  "citation:enanomapper/ontologies/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/mapkgsutils/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/mapkgsutils/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/mapkgsutils/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/pyaop/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/pyaop/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/pyaop/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/pysec2pri/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/pysec2pri/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "file": "https://github.com/jmillanacosta/pysec2pri/blob/HEAD/CITATION.cff",
@@ -184,35 +184,45 @@
   ]
  },
  "citation:jmillanacosta/pysec2pri/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/rdfsolve/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/rdfsolve/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/rdfsolve/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/seejobs/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/seejobs/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "citation:jmillanacosta/seejobs/codemeta.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
+ "citation:marvinm2/AOP-Wiki-Queries/CITATION.cff": {
+  "checked": "2026-11-30",
+  "value": [
+   {
+    "file": "https://github.com/marvinm2/AOP-Wiki-Queries/blob/HEAD/CITATION.cff",
+    "name": "Marvin Martens",
+    "orcid": "https://orcid.org/0000-0003-2230-0840"
+   }
+  ]
+ },
  "citation:marvinm2/AOPWikiRDF/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "file": "https://github.com/marvinm2/AOPWikiRDF/blob/HEAD/CITATION.cff",
@@ -227,7 +237,7 @@
   ]
  },
  "citation:marvinm2/rnaseq-mito-cachexia-paper/.zenodo.json": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "file": "https://github.com/marvinm2/rnaseq-mito-cachexia-paper/blob/HEAD/.zenodo.json",
@@ -237,7 +247,7 @@
   ]
  },
  "citation:marvinm2/rnaseq-mito-cachexia-paper/CITATION.cff": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "file": "https://github.com/marvinm2/rnaseq-mito-cachexia-paper/blob/HEAD/CITATION.cff",
@@ -247,72 +257,76 @@
   ]
  },
  "github-citations:adriaque": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:alexandra-valeanu": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:ammar257ammar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:djwetstede": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:dominikmartinat": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:dssib": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:fehrhart": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:gerganatancheva123": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:hasanbalci": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:iaortega": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:jannahastings": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:jkchang2015": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:johannehouweling": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:lindeschoenmaker": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:lrieswijk": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:lwinckers": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:marvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
+   [
+    "marvinm2/AOP-Wiki-Queries",
+    "CITATION.cff"
+   ],
    [
     "marvinm2/AOPWikiRDF",
     "CITATION.cff"
@@ -328,47 +342,47 @@
   ]
  },
  "github-citations:mirthhe": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:mmarvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:ntk73": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:nunogit": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:shakiraportfolio": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:tabbassidaloii": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:tassosp78": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:uanaf": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:vedina": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:westonslaughter": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-citations:youphendriks": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-item:actions-user": {
@@ -376,424 +390,424 @@
   "value": null
  },
  "github-item:adriaque": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:alexandra-valeanu": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:ammar257ammar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:cthoyt": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:denisesl22": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:djwetstede": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:dominikmartinat": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:dssib": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:egonw": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:fehrhart": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:gerganatancheva123": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:hasanbalci": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:iaortega": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:jannahastings": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:jkchang2015": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:johannehouweling": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:lindeschoenmaker": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:lrieswijk": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:lwinckers": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:marvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:mirthhe": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:mmarvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:ntk73": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:nunogit": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:ozancinar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:shakiraportfolio": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:tabbassidaloii": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:tassosp78": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:uanaf": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:vedina": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:westonslaughter": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:yojanagadiya": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-item:youphendriks": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:adriaque": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:alexandra-valeanu": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:ammar257ammar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:cthoyt": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "### Hi there 👋\n\nI work with biological knowledge graphs, machine learning, and artificial intelligence to identify active molecules and to deconvolute their mechanisms of action.\n\n🧰 My Projects\n\n- 📮 [Bioregistry](https://github.com/biopragmatics/bioregistry): an integrative registry of biological databases, ontologies, and nomenclatures.\n- 🧬 [Biological Expression Language (BEL)](https://biological-expression-language.github.io/): a domain specific language for representing molecular biology\n- 🌶️ [PyBEL](https://github.com/pybel): the computational ecosystem for compiling, querying, and analyzing knowledge graphs encoded in BEL\n- 📛 [PyOBO](https://github.com/pyobo): making ontologies and semantics accessible\n- 🤖 [PyKEEN](https://github.com/pykeen): knowledge graph embedding models for humans \n\n⚖️ My Core Scientific Values\n\n- ♻️ Reproducibility: code is part of the scientific process. It should be documented and re-usable by anyone.\n- 🔓 Openness: science is best when people can build on each others' work. Sharing data, code, and ideas has benefitted everyone, and is also the responsiblity of a scientist to pay forward.\n- 🎯 Thoroughness: quality is dependent on taking great care throughout all steps\n\n📫 My Interblag\n\nBesides my email and blog (on the left), I'm also in the internet in the following places:\n\n- [ORCID](https://orcid.org/0000-0003-4423-4370) \n- [Wikidata](https://www.wikidata.org/wiki/Q47475003)\n- [Google Scholar](https://scholar.google.com/citations?user=PjrpzUIAAAAJ)\n- [DBLP](https://dblp.org/pid/199/2168)\n- <a rel=\"me\" href=\"https://scholar.social/@cthoyt\" title=\"cthoyt\">https://scholar.social/@cthoyt</a>\n\nit turns out i commit a lot (always with squash merges):\n\n[![committers.top badge](https://user-badge.committers.top/germany/cthoyt.svg)](https://user-badge.committers.top/germany/cthoyt)\n"
  },
  "github-readme:denisesl22": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:djwetstede": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:dominikmartinat": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "- 👋 Hi, I’m @DominikMartinat\n- 👀 I’m interested in bioinformatics, wargaming and history.\n- 🌱 I’m currently learning how to make stuff more FAIR.\n- 💞️ I’m looking to collaborate on FAIRification and making stuff mor interoperable via linked data model.\n- 📫 How to reach me ... dominik.martinat@gmail.com\n\n<!---\nDominikMartinat/DominikMartinat is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.\nYou can click the Preview link to take a look at your changes.\n--->\n"
  },
  "github-readme:dssib": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:egonw": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "### Some selection of Projects\n\n* Funded Research: [VHP4Safety](https://twitter.com/vhp4safety), EFSA grant, [INTOXICOM](https://elixir-europe.org/internal-projects/commissioned-services/integrating-toxicology-community), [FAIR4ChemNL](https://tdcc.nl/projects/tdcc-nes-projects/fair4chemnl-accelerating-the-adoption-of-universal-data-standards-in-chemistry/), [FAIRify](https://tdcc.nl/projects/tdcc-lsh-project-initiatives/)\n* Open Science: [WikiPathways](https://github.com/wikipathways), [Chemistry Development Kit](https://github.com/cdk), [Jmol](https://jmol.org/), [Scholia](https://github.com/wdscholia), [BridgeDb](https://www.bridgedb.org/)\n* ELIXIR: [Bioschemas](https://github.com/bioschemas/), [BridgeDb](https://github.com/bridgedb)\n\n### News\n* 2026-05-28 The VHP4Safety project publicly release 1.0 of the [Virtual Human Platform](https://platform.vhp4safety.nl/)\n* 2026-03-08 [CDK 2.12](https://doi.org/10.59350/gw9at-srp84) was released\n* 2025-11-30 The VHP4Safety [Virtual Human Platform](https://platform.vhp4safety.nl/) is really shaping up\n* 2025-09-01 Two [TDCC](https://tdcc.nl/) grants have started where we will work on more FAIR competency dissemination\n* 2024-10-15 The [paper outlining VHP4Safety](https://doi.org/10.14573/altex.2407211) has been published\n* 2024-09-01 Our BiGCaT group merged with two other groups into the new [Department of Translational Genomics](https://www.maastrichtuniversity.nl/research/translational-genomics)\n* 2024-07-26 My [chem-bla-ics blog](https://chem-bla-ics.linkedchemistry.info/) moved to Git [a year ago](https://github.com/egonw/blog2/commit/097ba23d7c2cdcf848c55ccd537941d99b480abb)\n* 2023-12-15 We received an [NWO Open Science grant](https://doi.org/10.3897/rio.10.e124884) to work on the Chemistry Development Kit\n"
  },
  "github-readme:fehrhart": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:gerganatancheva123": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:hasanbalci": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:iaortega": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:jannahastings": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:jkchang2015": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:johannehouweling": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:lindeschoenmaker": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:lrieswijk": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:lwinckers": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:marvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:mirthhe": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "# 👋 Hi, I'm Mirthe\n\nI'm a curious and creative software developer with a background in bioinformatics, scientific computing, and UI/UX design. I enjoy turning complex problems into intuitive, reliable software that makes technology and information more accessible.\n\n## What I Do\n\n- **Software Engineering & AI:** Building applications, API integrations, and AI-powered workflows using Python, TypeScript, AWS, and LLMs.\n- **Scientific Software & Bioinformatics:** Experience developing research tools for toxicology, pharmacokinetic modeling, and scientific data workflows.\n- **UI/UX & Frontend Development:** Designing and building thoughtful, user-friendly interfaces that make complex systems easier to understand.\n- **Data & Visualization:** Transforming complex information into clear, meaningful insights through data processing and visualization.\n\n## Current Work\n\nI'm currently a **Software Developer at Gladior**, where I develop AI-powered solutions, backend integrations, and applications for a variety of business challenges.\n\nPreviously, I worked as a **Research Software Developer at Maastricht University**, contributing to VHP4Safety. My work focused on scientific software for physiologically based pharmacokinetic (PBPK) modeling, research data workflows, and AI-assisted literature research.\n\n## Tech Stack\n\n**Languages:** Python, TypeScript, JavaScript, R, SQL, HTML & CSS\n\n**Technologies:** React, AWS, REST APIs, LLMs, RAG, AI agents, Git\n\n**Interests:** Scientific computing, AI engineering, data visualization, accessible software, and human-centered design\n\n## Outside the Screen\n\nWhen I'm not building software or exploring new technologies, you'll probably find me enjoying nature, gaming, or reading about human behavior and design psychology. 🌱\n\n## Let's Connect!\n\nI'm always interested in exchanging ideas about technology, science, and design. Feel free to reach out!\n"
  },
  "github-readme:mmarvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:ntk73": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:nunogit": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:ozancinar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:shakiraportfolio": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:tabbassidaloii": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:tassosp78": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:uanaf": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:vedina": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-readme:westonslaughter": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "- 👋 Hi, I’m @westonslaughter\n\nRivers! \n"
  },
  "github-readme:yojanagadiya": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "## Hi there, I am Yojana Gadiya 👋\n\n![Profile Hits](https://rushter.com/counter.svg)\n\n\n- 🔭 I’m currently working as a data scientist at @[Enveda](https://www.envedabio.com/)\n- 😄 Pronouns: She/her\n- 💻 Currently focusing on data aggregation and ETL pipelines for metabolomics data for drug discovery and development\n- 🌱 I love developing Python packages for community use. My works include\n  - [PEMT](https://pypi.org/project/PEMT/) - a pharmaceutical patent mining tool\n  - [pyBiodatafuse](https://pypi.org/project/pyBiodatafuse/) - a modular query biomedical data ingestion pipeline \n- 💬 Ask me about: FAIR, Knowledge graphs, Patent mining, Chemoinformatics\n- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/yojana-gadiya-477739113/), [Google Scholar](https://scholar.google.com/citations?user=LDgRXckAAAAJ&hl=en)\n- - 👯 I have been part of several EU/IMI projects in my previous role: [FAIRplus](https://fairplus-project.eu/), [REMEDi4ALL](https://remedi4all.org/), [AMR Accelerator](https://amr-accelerator.eu/)\n- 🤓 I was also a Chemoinformatics FAIR Data Champion at [FAIRsharing.org](https://fairsharing.org/)\n\n\n### Expertise preview\n\n<p>\n  <a href=\"https://github.com/anuraghazra/github-readme-stats\"><img align=\"right\" width=\"50%\" src=\"https://github-readme-stats.vercel.app/api?username=yojanagadiya&hide=contribs,issues&show_icons=true&hide_border=true\" alt=\"Yojana's github stats\" />\n  </a>\n\n  <img alt=\"GraphQL\" src=\"https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white\" /> <img alt=\"git\" src=\"https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white\" /> <img alt=\"Neo4J\" src=\"https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white\" /> <img alt=\"MySQL\" src=\"https://img.shields.io/badge/mysql-%2300f.svg?style=flat-square&logo=mysql&logoColor=white\" /> <img alt=\"AWS\" src=\"https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white\" /> \n  <br />\n  <img alt=\"LaTeX\" src=\"https://img.shields.io/badge/latex-%23008080.svg?style=flat-square&logo=latex&logoColor=white\" /> <img alt=\"Markdown\" src=\"https://img.shields.io/badge/markdown-%23000000.svg?style=flat-squre&logo=markdown&logoColor=white\" /> <img alt=\"Python\" src=\"https://img.shields.io/badge/python-3670A0?style=flat-squre&logo=python&logoColor=ffdd54\" /> <img alt=\"Matplotlib\" src=\"https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black\" /> \n  <br />\n  ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat-square&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white) \t![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat-square&logo=scipy&logoColor=%white) ![CodeCov](https://img.shields.io/badge/codecov-%23ff0077.svg?style=flat-square&logo=codecov&logoColor=white) \n  <br />\n  ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat-square&logo=selenium&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat-square&logo=gitlab&logoColor=white) \n\n<p>\n\n"
  },
  "github-readme:youphendriks": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "github-social:adriaque": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:alexandra-valeanu": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/alexandra-văleanu-1806a2191/"
   ]
  },
  "github-social:ammar257ammar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:cthoyt": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://scholar.social/@cthoyt",
    "https://www.linkedin.com/in/cthoyt/"
   ]
  },
  "github-social:denisesl22": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:djwetstede": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:dominikmartinat": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:dssib": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:egonw": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://social.edu.nl/@egonw",
    "https://mastodon.social/@egonw"
   ]
  },
  "github-social:fehrhart": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:gerganatancheva123": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:hasanbalci": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:iaortega": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:jannahastings": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:jkchang2015": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:jmillanacosta": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://pypi.org/user/jmillanacosta/"
   ]
  },
  "github-social:johannehouweling": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:lindeschoenmaker": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:lrieswijk": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:lwinckers": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:marvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:mirthhe": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/mirtheklaassen/",
    "https://www.instagram.com/nn.irthe"
   ]
  },
  "github-social:mmarvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:ntk73": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:nunogit": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:ozancinar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:shakiraportfolio": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:tabbassidaloii": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:tassosp78": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/tassospapadiamantis/"
   ]
  },
  "github-social:uanaf": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:vedina": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://twitter.com/10705013",
    "https://bsky.app/profile/n107055013.bsky.social"
   ]
  },
  "github-social:westonslaughter": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-social:yojanagadiya": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/yojana-gadiya-477739113",
    "https://orcid.org/0000-0002-7683-0452"
   ]
  },
  "github-social:youphendriks": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "github-user:actions-user": {
@@ -804,624 +818,624 @@
   }
  },
  "github-user:adriaque": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Alejandro Adriaque Lozano"
   }
  },
  "github-user:alexandra-valeanu": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Alexandra Valeanu"
   }
  },
  "github-user:ammar257ammar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Ammar Ammar"
   }
  },
  "github-user:cthoyt": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "https://cthoyt.com",
    "name": "Charles Tapley Hoyt"
   }
  },
  "github-user:denisesl22": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "De"
   }
  },
  "github-user:djwetstede": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:dominikmartinat": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:dssib": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "sib.swiss",
    "name": "Ana Claudia Sima"
   }
  },
  "github-user:egonw": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "https://chem-bla-ics.linkedchemistry.info/",
    "name": "Egon Willighagen"
   }
  },
  "github-user:fehrhart": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Friederike (Freddie) Ehrhart"
   }
  },
  "github-user:gerganatancheva123": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:hasanbalci": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "https://hasanbalci.github.io/",
    "name": "Hasan Balcı"
   }
  },
  "github-user:iaortega": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Isaac Arturo Ortega Alvarado"
   }
  },
  "github-user:jannahastings": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Janna Hastings"
   }
  },
  "github-user:jkchang2015": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "JKChang"
   }
  },
  "github-user:johannehouweling": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Jente Houweling"
   }
  },
  "github-user:lindeschoenmaker": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:lrieswijk": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Linda Rieswijk"
   }
  },
  "github-user:lwinckers": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Laurent Winckers"
   }
  },
  "github-user:marvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Marvin Martens"
   }
  },
  "github-user:mirthhe": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Mirthe"
   }
  },
  "github-user:mmarvinm2": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:ntk73": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "web.uni-plovdiv.bg/nick",
    "name": "Nikolay Kochev"
   }
  },
  "github-user:nunogit": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:ozancinar": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Ozan Çınar"
   }
  },
  "github-user:shakiraportfolio": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Shakira"
   }
  },
  "github-user:tabbassidaloii": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Tooba Abbassi-Daloii"
   }
  },
  "github-user:tassosp78": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Tassos Papadiamantis"
   }
  },
  "github-user:uanaf": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": null
   }
  },
  "github-user:vedina": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "http://vedina.users.sourceforge.net",
    "name": "Nina Jeliazkova"
   }
  },
  "github-user:westonslaughter": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "https://westonslaughter.github.io/me/#home",
    "name": "Wes Slaughter"
   }
  },
  "github-user:yojanagadiya": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Yojana Gadiya"
   }
  },
  "github-user:youphendriks": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "blog": "",
    "name": "Youp Hendriks"
   }
  },
  "openalex:https://orcid.org/0000-0001-5410-599X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5063972221",
    "orcid": "https://orcid.org/0000-0001-5410-599X"
   }
  },
  "openalex:https://orcid.org/0000-0001-5416-085X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5028735728",
    "orcid": "https://orcid.org/0000-0001-5416-085X"
   }
  },
  "openalex:https://orcid.org/0000-0001-5706-2163": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5070456387",
    "orcid": "https://orcid.org/0000-0001-5706-2163"
   }
  },
  "openalex:https://orcid.org/0000-0001-5934-3559": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5059247283",
    "orcid": "https://orcid.org/0000-0001-5934-3559"
   }
  },
  "openalex:https://orcid.org/0000-0001-6125-6147": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5114530520",
+   "openalex": "https://openalex.org/A5092764352",
    "orcid": "https://orcid.org/0000-0001-6125-6147"
   }
  },
  "openalex:https://orcid.org/0000-0001-6611-7883": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5093405122",
    "orcid": "https://orcid.org/0000-0001-6611-7883"
   }
  },
  "openalex:https://orcid.org/0000-0001-7542-0286": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5060194743",
    "orcid": "https://orcid.org/0000-0001-7542-0286"
   }
  },
  "openalex:https://orcid.org/0000-0001-7883-3756": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5039336067",
    "orcid": "https://orcid.org/0000-0001-7883-3756"
   }
  },
  "openalex:https://orcid.org/0000-0001-8319-7758": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5062979397",
    "orcid": "https://orcid.org/0000-0001-8319-7758"
   }
  },
  "openalex:https://orcid.org/0000-0001-8449-1318": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5136731725",
+   "openalex": "https://openalex.org/A5071903823",
    "orcid": "https://orcid.org/0000-0001-8449-1318"
   }
  },
  "openalex:https://orcid.org/0000-0001-8501-7319": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5034175804",
    "orcid": "https://orcid.org/0000-0001-8501-7319"
   }
  },
  "openalex:https://orcid.org/0000-0001-8907-5348": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5017967454",
    "orcid": "https://orcid.org/0000-0001-8907-5348"
   }
  },
  "openalex:https://orcid.org/0000-0001-9773-4008": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5048705669",
    "orcid": "https://orcid.org/0000-0001-9773-4008"
   }
  },
  "openalex:https://orcid.org/0000-0002-1297-3104": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5140909346",
+   "openalex": "https://openalex.org/A5065261938",
    "orcid": "https://orcid.org/0000-0002-1297-3104"
   }
  },
  "openalex:https://orcid.org/0000-0002-1849-5246": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5137692572",
+   "openalex": "https://openalex.org/A5018032298",
    "orcid": "https://orcid.org/0000-0002-1849-5246"
   }
  },
  "openalex:https://orcid.org/0000-0002-2061-091X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5089900113",
    "orcid": "https://orcid.org/0000-0002-2061-091X"
   }
  },
  "openalex:https://orcid.org/0000-0002-3435-7775": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5061353760",
-   "orcid": "https://orcid.org/0000-0002-7770-620X"
+   "openalex": "https://openalex.org/A5018763133",
+   "orcid": "https://orcid.org/0000-0002-3435-7775"
   }
  },
  "openalex:https://orcid.org/0000-0002-4166-7093": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5061091441",
    "orcid": "https://orcid.org/0000-0002-4166-7093"
   }
  },
  "openalex:https://orcid.org/0000-0002-4322-6179": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5121185742",
+   "openalex": "https://openalex.org/A5056989071",
    "orcid": "https://orcid.org/0000-0002-4322-6179"
   }
  },
  "openalex:https://orcid.org/0000-0002-4409-1974": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5073178090",
    "orcid": "https://orcid.org/0000-0002-4409-1974"
   }
  },
  "openalex:https://orcid.org/0000-0002-4693-0591": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5064769212",
    "orcid": "https://orcid.org/0000-0002-4693-0591"
   }
  },
  "openalex:https://orcid.org/0000-0002-4751-4637": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5090914801",
    "orcid": "https://orcid.org/0000-0002-4751-4637"
   }
  },
  "openalex:https://orcid.org/0000-0002-4904-3269": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5080912462",
    "orcid": "https://orcid.org/0000-0002-4904-3269"
   }
  },
  "openalex:https://orcid.org/0000-0002-5231-0639": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5059989452",
    "orcid": "https://orcid.org/0000-0002-5231-0639"
   }
  },
  "openalex:https://orcid.org/0000-0002-5301-3142": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5075750072",
    "orcid": "https://orcid.org/0000-0002-5301-3142"
   }
  },
  "openalex:https://orcid.org/0000-0002-6943-6887": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5010680425",
+   "openalex": "https://openalex.org/A5063942302",
    "orcid": "https://orcid.org/0000-0002-6943-6887"
   }
  },
  "openalex:https://orcid.org/0000-0002-7260-2129": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5022180345",
    "orcid": "https://orcid.org/0000-0002-7260-2129"
   }
  },
  "openalex:https://orcid.org/0000-0002-7449-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5078283120",
    "orcid": "https://orcid.org/0000-0002-7449-1266"
   }
  },
  "openalex:https://orcid.org/0000-0002-7683-0452": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5004719764",
    "orcid": "https://orcid.org/0000-0002-7683-0452"
   }
  },
  "openalex:https://orcid.org/0000-0002-7699-8191": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5062841937",
    "orcid": "https://orcid.org/0000-0002-7699-8191"
   }
  },
  "openalex:https://orcid.org/0000-0002-7770-620X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5061353760",
    "orcid": "https://orcid.org/0000-0002-7770-620X"
   }
  },
  "openalex:https://orcid.org/0000-0002-8399-8990": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5066436740",
    "orcid": "https://orcid.org/0000-0002-8399-8990"
   }
  },
  "openalex:https://orcid.org/0000-0002-8607-9965": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5017246181",
    "orcid": "https://orcid.org/0000-0002-8607-9965"
   }
  },
  "openalex:https://orcid.org/0000-0002-9077-5664": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5009119354",
    "orcid": "https://orcid.org/0000-0002-9077-5664"
   }
  },
  "openalex:https://orcid.org/0000-0002-9209-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5051819631",
    "orcid": "https://orcid.org/0000-0002-9209-1266"
   }
  },
  "openalex:https://orcid.org/0000-0002-9454-4783": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5060151962",
    "orcid": "https://orcid.org/0000-0002-9454-4783"
   }
  },
  "openalex:https://orcid.org/0000-0003-0329-1977": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5022720376",
    "orcid": "https://orcid.org/0000-0003-0329-1977"
   }
  },
  "openalex:https://orcid.org/0000-0003-1062-5576": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5046703960",
    "orcid": "https://orcid.org/0000-0003-1062-5576"
   }
  },
  "openalex:https://orcid.org/0000-0003-1224-9690": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5088503440",
    "orcid": "https://orcid.org/0000-0003-1224-9690"
   }
  },
  "openalex:https://orcid.org/0000-0003-1661-6304": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5041567966",
    "orcid": "https://orcid.org/0000-0003-1661-6304"
   }
  },
  "openalex:https://orcid.org/0000-0003-1781-5508": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5067900225",
    "orcid": "https://orcid.org/0000-0003-1781-5508"
   }
  },
  "openalex:https://orcid.org/0000-0003-2102-3626": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5048229400",
    "orcid": "https://orcid.org/0000-0003-2102-3626"
   }
  },
  "openalex:https://orcid.org/0000-0003-2230-0840": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5046933371",
    "orcid": "https://orcid.org/0000-0003-2230-0840"
   }
  },
  "openalex:https://orcid.org/0000-0003-2391-0384": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5031153467",
    "orcid": "https://orcid.org/0000-0003-2391-0384"
   }
  },
  "openalex:https://orcid.org/0000-0003-2760-7702": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5033016821",
    "orcid": "https://orcid.org/0000-0003-2760-7702"
   }
  },
  "openalex:https://orcid.org/0000-0003-2878-4049": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5049490324",
    "orcid": "https://orcid.org/0000-0003-2878-4049"
   }
  },
  "openalex:https://orcid.org/0000-0003-2940-8926": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5045654542",
    "orcid": "https://orcid.org/0000-0003-2940-8926"
   }
  },
  "openalex:https://orcid.org/0000-0003-3213-4495": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5032183252",
    "orcid": "https://orcid.org/0000-0003-3213-4495"
   }
  },
  "openalex:https://orcid.org/0000-0003-4250-4584": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "openalex": "https://openalex.org/A5157860614",
+   "openalex": "https://openalex.org/A5085054719",
    "orcid": "https://orcid.org/0000-0003-4250-4584"
   }
  },
  "openalex:https://orcid.org/0009-0002-4110-241X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5102953632",
    "orcid": "https://orcid.org/0009-0002-4110-241X"
   }
  },
  "openalex:https://orcid.org/0009-0002-7664-0058": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {}
  },
  "openalex:https://orcid.org/0009-0003-1183-4991": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5102742045",
    "orcid": "https://orcid.org/0009-0003-1183-4991"
   }
  },
  "openalex:https://orcid.org/0009-0005-3680-0645": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5052339018",
    "orcid": "https://orcid.org/0009-0005-3680-0645"
   }
  },
  "openalex:https://orcid.org/0009-0007-1364-797X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5093329177",
    "orcid": "https://orcid.org/0009-0007-1364-797X"
   }
  },
  "openalex:https://orcid.org/0009-0007-2045-4009": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "openalex": "https://openalex.org/A5075686370",
    "orcid": "https://orcid.org/0009-0007-2045-4009"
   }
  },
  "orcid-claimants:10.1016/j.toxlet.2025.07.1074": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-claimants:10.1038/s41597-026-07345-6": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://orcid.org/0000-0002-4166-7093",
    "https://orcid.org/0009-0007-1364-797X",
@@ -1429,93 +1443,93 @@
   ]
  },
  "orcid-claimants:10.1093/bioinformatics/btag064": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://orcid.org/0000-0002-4166-7093",
    "https://orcid.org/0000-0001-6611-7883",
    "https://orcid.org/0000-0002-8399-8990",
-   "https://orcid.org/0000-0003-3213-4495",
    "https://orcid.org/0000-0002-7683-0452",
-   "https://orcid.org/0000-0001-7542-0286",
-   "https://orcid.org/0000-0002-4904-3269"
+   "https://orcid.org/0000-0003-3213-4495",
+   "https://orcid.org/0000-0002-4904-3269",
+   "https://orcid.org/0000-0001-7542-0286"
   ]
  },
  "orcid-claimants:10.1093/nar/gkad960": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://orcid.org/0000-0001-5410-599X",
    "https://orcid.org/0000-0001-8319-7758",
-   "https://orcid.org/0009-0007-2045-4009",
-   "https://orcid.org/0000-0002-4166-7093",
-   "https://orcid.org/0000-0003-2230-0840",
-   "https://orcid.org/0000-0001-9773-4008",
    "https://orcid.org/0000-0001-8449-1318",
-   "https://orcid.org/0000-0003-1661-6304",
-   "https://orcid.org/0000-0003-2940-8926",
-   "https://orcid.org/0000-0002-4904-3269",
    "https://orcid.org/0000-0001-8501-7319",
    "https://orcid.org/0000-0003-2878-4049",
+   "https://orcid.org/0000-0003-2940-8926",
+   "https://orcid.org/0000-0002-4166-7093",
    "https://orcid.org/0000-0002-7699-8191",
-   "https://orcid.org/0000-0001-5934-3559"
+   "https://orcid.org/0000-0001-9773-4008",
+   "https://orcid.org/0000-0003-2230-0840",
+   "https://orcid.org/0009-0007-2045-4009",
+   "https://orcid.org/0000-0002-4904-3269",
+   "https://orcid.org/0000-0001-5934-3559",
+   "https://orcid.org/0000-0003-1661-6304"
   ]
  },
  "orcid-claimants:10.24406/publica-8969": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-claimants:10.3389/fphy.2023.1271842": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
-   "https://orcid.org/0000-0002-2061-091X",
-   "https://orcid.org/0000-0003-4250-4584",
    "https://orcid.org/0009-0003-1183-4991",
    "https://orcid.org/0000-0002-4166-7093",
-   "https://orcid.org/0000-0001-5416-085X",
    "https://orcid.org/0000-0002-8399-8990",
+   "https://orcid.org/0000-0003-4250-4584",
    "https://orcid.org/0000-0002-5231-0639",
-   "https://orcid.org/0000-0001-9227-0670",
+   "https://orcid.org/0000-0002-1297-3104",
    "https://orcid.org/0000-0002-4322-6179",
-   "https://orcid.org/0000-0002-1297-3104"
+   "https://orcid.org/0000-0001-9227-0670",
+   "https://orcid.org/0000-0001-5416-085X",
+   "https://orcid.org/0000-0002-2061-091X"
   ]
  },
  "orcid-claimants:10.37044/osf.io/8qeh5_v1": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
+   "https://orcid.org/0000-0002-7260-2129",
    "https://orcid.org/0000-0001-7883-3756",
-   "https://orcid.org/0000-0001-8907-5348",
-   "https://orcid.org/0000-0002-7260-2129"
+   "https://orcid.org/0000-0001-8907-5348"
   ]
  },
  "orcid-claimants:10.37044/osf.io/ptmg5_v1": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://orcid.org/0000-0001-7883-3756",
-   "https://orcid.org/0000-0002-4166-7093",
    "https://orcid.org/0000-0003-2391-0384",
+   "https://orcid.org/0000-0002-4166-7093",
    "https://orcid.org/0000-0002-7683-0452",
    "https://orcid.org/0000-0002-7449-1266",
    "https://orcid.org/0000-0002-4904-3269"
   ]
  },
  "orcid-claimants:10.37044/osf.io/un2rw": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
-   "https://orcid.org/0000-0003-4250-4584",
    "https://orcid.org/0000-0002-4166-7093",
    "https://orcid.org/0009-0002-7664-0058",
    "https://orcid.org/0000-0002-9209-1266",
    "https://orcid.org/0009-0002-4110-241X",
-   "https://orcid.org/0000-0002-9077-5664",
+   "https://orcid.org/0000-0003-4250-4584",
    "https://orcid.org/0000-0003-1062-5576",
-   "https://orcid.org/0000-0002-3435-7775"
+   "https://orcid.org/0000-0002-3435-7775",
+   "https://orcid.org/0000-0002-9077-5664"
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-5410-599X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0001-5416-085X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1532,7 +1546,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-5706-2163": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1541,15 +1555,15 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-5934-3559": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0001-6125-6147": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0001-6611-7883": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1558,7 +1572,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-7542-0286": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "ISNI",
@@ -1571,11 +1585,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-7883-3756": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0001-8319-7758": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1584,7 +1598,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-8449-1318": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1593,11 +1607,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-8501-7319": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0001-8907-5348": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1614,7 +1628,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0001-9773-4008": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1623,7 +1637,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-1297-3104": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Ciência ID",
@@ -1632,7 +1646,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-1849-5246": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Loop profile",
@@ -1645,7 +1659,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-2061-091X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1662,7 +1676,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-3435-7775": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Loop profile",
@@ -1671,11 +1685,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-4166-7093": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-4322-6179": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1688,19 +1702,19 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-4409-1974": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-4693-0591": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-4751-4637": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-4904-3269": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1713,7 +1727,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-5231-0639": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "ResearcherID",
@@ -1730,7 +1744,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-5301-3142": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1739,11 +1753,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-6943-6887": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-7260-2129": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Loop profile",
@@ -1752,11 +1766,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-7449-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-7683-0452": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Loop profile",
@@ -1777,27 +1791,27 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-7699-8191": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-7770-620X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-8399-8990": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-8607-9965": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-9077-5664": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0002-9209-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "ResearcherID",
@@ -1810,15 +1824,15 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0002-9454-4783": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0003-0329-1977": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0003-1062-5576": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Loop profile",
@@ -1831,11 +1845,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-1224-9690": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0003-1661-6304": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1844,7 +1858,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-1781-5508": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1853,7 +1867,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-2102-3626": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Digital Author ID (DAI)",
@@ -1866,7 +1880,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-2230-0840": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Loop profile",
@@ -1879,7 +1893,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-2391-0384": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Researcher Name Resolver ID",
@@ -1888,7 +1902,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-2760-7702": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1901,11 +1915,11 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-2878-4049": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0000-0003-2940-8926": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "SciProfiles",
@@ -1914,7 +1928,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-3213-4495": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1923,7 +1937,7 @@
   ]
  },
  "orcid-ids:https://orcid.org/0000-0003-4250-4584": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "label": "Scopus Author ID",
@@ -1956,95 +1970,95 @@
   ]
  },
  "orcid-ids:https://orcid.org/0009-0002-4110-241X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0009-0002-7664-0058": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0009-0003-1183-4991": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0009-0005-3680-0645": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0009-0007-1364-797X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-ids:https://orcid.org/0009-0007-2045-4009": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-item:0000-0001-5410-599X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q28865047"
  },
  "orcid-item:0000-0001-5416-085X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q39585759"
  },
  "orcid-item:0000-0001-5706-2163": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q28530149"
  },
  "orcid-item:0000-0001-5934-3559": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q19845608"
  },
  "orcid-item:0000-0001-6125-6147": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "orcid-item:0000-0001-6611-7883": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q117834010"
  },
  "orcid-item:0000-0001-7542-0286": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q20895241"
  },
  "orcid-item:0000-0001-7883-3756": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q54302726"
  },
  "orcid-item:0000-0001-8319-7758": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q130642378"
  },
  "orcid-item:0000-0001-8449-1318": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q43744369"
  },
  "orcid-item:0000-0001-8501-7319": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q136396711"
  },
  "orcid-item:0000-0001-8907-5348": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q51602692"
  },
  "orcid-item:0000-0001-9773-4008": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q19845625"
  },
  "orcid-item:0000-0002-1297-3104": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q100409486"
  },
  "orcid-item:0000-0002-1849-5246": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q88046313"
  },
  "orcid-item:0000-0002-2061-091X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q54303216"
  },
  "orcid-item:0000-0002-3435-7775": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q28530416"
  },
  "orcid-item:0000-0002-3469-4923": {
@@ -2052,131 +2066,131 @@
   "value": "Q27902110"
  },
  "orcid-item:0000-0002-4166-7093": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q116446553"
  },
  "orcid-item:0000-0002-4322-6179": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q27061849"
  },
  "orcid-item:0000-0002-4409-1974": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q140771297"
  },
  "orcid-item:0000-0002-4693-0591": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q43370277"
  },
  "orcid-item:0000-0002-4751-4637": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q45907528"
  },
  "orcid-item:0000-0002-4904-3269": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q89321648"
  },
  "orcid-item:0000-0002-5231-0639": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q45351113"
  },
  "orcid-item:0000-0002-5301-3142": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q19845641"
  },
  "orcid-item:0000-0002-6943-6887": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q59490274"
  },
  "orcid-item:0000-0002-7260-2129": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q63958202"
  },
  "orcid-item:0000-0002-7449-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q56888653"
  },
  "orcid-item:0000-0002-7683-0452": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q70206064"
  },
  "orcid-item:0000-0002-7699-8191": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q27987764"
  },
  "orcid-item:0000-0002-7770-620X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q28025534"
  },
  "orcid-item:0000-0002-8399-8990": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q86442640"
  },
  "orcid-item:0000-0002-8607-9965": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q28541054"
  },
  "orcid-item:0000-0002-9077-5664": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q57058833"
  },
  "orcid-item:0000-0002-9209-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q127038569"
  },
  "orcid-item:0000-0002-9454-4783": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q92186214"
  },
  "orcid-item:0000-0003-0329-1977": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q89571039"
  },
  "orcid-item:0000-0003-1062-5576": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q96189622"
  },
  "orcid-item:0000-0003-1224-9690": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q19851164"
  },
  "orcid-item:0000-0003-1661-6304": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q114718357"
  },
  "orcid-item:0000-0003-1781-5508": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q56510144"
  },
  "orcid-item:0000-0003-2102-3626": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q55453416"
  },
  "orcid-item:0000-0003-2230-0840": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q42369611"
  },
  "orcid-item:0000-0003-2391-0384": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q58484212"
  },
  "orcid-item:0000-0003-2760-7702": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q56459199"
  },
  "orcid-item:0000-0003-2878-4049": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q123631021"
  },
  "orcid-item:0000-0003-2940-8926": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q123631063"
  },
  "orcid-item:0000-0003-3213-4495": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q118146531"
  },
  "orcid-item:0000-0003-4250-4584": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q28651697"
  },
  "orcid-item:0000-0003-4423-4370": {
@@ -2184,105 +2198,105 @@
   "value": "Q47475003"
  },
  "orcid-item:0009-0002-4110-241X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "orcid-item:0009-0002-7664-0058": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "orcid-item:0009-0003-1183-4991": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "orcid-item:0009-0005-3680-0645": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": "Q124399961"
  },
  "orcid-item:0009-0007-1364-797X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "orcid-item:0009-0007-2045-4009": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "orcid-names:https://orcid.org/0000-0001-5416-085X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Martin Himly"
   ]
  },
  "orcid-names:https://orcid.org/0000-0001-9227-0670": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Karin Slater"
   ]
  },
  "orcid-names:https://orcid.org/0000-0002-1297-3104": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Anastasios Papadiamantis"
   ]
  },
  "orcid-names:https://orcid.org/0000-0002-2061-091X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Georgios Gkoutos"
   ]
  },
  "orcid-names:https://orcid.org/0000-0002-4322-6179": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Nina Jeliazkova",
    "Nina Nikolova"
   ]
  },
  "orcid-names:https://orcid.org/0000-0002-5231-0639": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Vladimir Lobaskin"
   ]
  },
  "orcid-names:https://orcid.org/0000-0002-8399-8990": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Ammar Ammar"
   ]
  },
  "orcid-names:https://orcid.org/0000-0003-2102-3626": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Theo de Kok"
   ]
  },
  "orcid-names:https://orcid.org/0000-0003-4250-4584": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Iseult Lynch",
    "Iseult Yilmaz"
   ]
  },
  "orcid-names:https://orcid.org/0009-0002-4110-241X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Riju Roy Chowdhury"
   ]
  },
  "orcid-names:https://orcid.org/0009-0002-7664-0058": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Meike Bunger"
   ]
  },
  "orcid-names:https://orcid.org/0009-0003-1183-4991": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "Martin Ziegler"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-5410-599X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://scholar.google.com/citations?user=lp_fj-AAAAAJ&hl=en&oi=ao",
    "https://github.com/khanspers",
@@ -2290,13 +2304,13 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-5416-085X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.plus.ac.at/biowissenschaften/der-fachbereich/arbeitsgruppen/ag-himly/martin-himly/"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-5706-2163": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://gladstone.org/people/alex-pico",
    "http://nrnb.org/people.html",
@@ -2304,19 +2318,19 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-5934-3559": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0001-6125-6147": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0001-6611-7883": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0001-7542-0286": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://cris.maastrichtuniversity.nl/portal/en/persons/egon-willighagen(2ad8fbe2-e873-404d-85c7-e0c125a6ead7).html",
    "http://egonw.github.io/",
@@ -2335,55 +2349,55 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-7883-3756": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://researchmap.jp/shuichikawashima/"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-8319-7758": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0001-8449-1318": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://github.com/DeniseSl22",
    "https://cris.maastrichtuniversity.nl/en/persons/9898711a-b781-46e3-9182-a2162e693de1"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-8501-7319": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://twitter.com/kozo2",
    "https://github.com/kozo2"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-8907-5348": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "http://www.di.uniovi.es/~labra"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0001-9773-4008": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-1297-3104": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-1849-5246": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-2061-091X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://gkoutos.github.io/"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-3435-7775": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://twitter.com/pennynymark",
    "https://publons.com/researcher/3184728/penny-nymark/",
@@ -2391,11 +2405,11 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-4166-7093": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-4322-6179": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://scholar.google.com/citations?user=2eBL2WMAAAAJ&hl=en",
    "https://www.ideaconsult.net/",
@@ -2404,15 +2418,15 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-4409-1974": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-4693-0591": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-4751-4637": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://larsgw.github.io",
    "https://larsgw.blogspot.com",
@@ -2421,36 +2435,36 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-4904-3269": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-5231-0639": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-5301-3142": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "http://www.bigcat.unimaas.nl",
    "https://twitter.com/Chris_Evelo"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-6943-6887": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-7260-2129": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-7449-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://genomic.social/@jervenbolleman"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-7683-0452": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/yojana-gadiya-477739113/",
    "https://github.com/YojanaGadiya",
@@ -2458,26 +2472,26 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-7699-8191": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-7770-620X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/pub/friederike-ehrhart/74/181/41a?trk=pub-pbmap",
    "http://purl.org/np/RA1QiaPTiY41EfjjcPLMWu_LnRGAYxGAfqV9puFoklLWU"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-8399-8990": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-8607-9965": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-9077-5664": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "http://sabiork.h-its.org/",
    "https://fair-dom.org/",
@@ -2485,23 +2499,23 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0002-9209-1266": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0002-9454-4783": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/laurent-winckers/"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-0329-1977": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://github.com/ozancinar"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-1062-5576": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://nanodash.knowledgepixels.com/user?1&id=https://orcid.org/0000-0003-1062-5576",
    "https://github.com/burgerga",
@@ -2510,62 +2524,62 @@
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-1224-9690": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://cris.maastrichtuniversity.nl/en/persons/1a524433-c2a5-4a11-ac58-45b5b6d426dd"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-1661-6304": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
-   "https://fondufemittendorflab.vai.org/"
+   "https://github.com/elissonnog/"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-1781-5508": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0003-2102-3626": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://cris.maastrichtuniversity.nl/en/persons/4e16873b-8cc7-4bb9-bc83-035bd1e205cf"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-2230-0840": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://cris.maastrichtuniversity.nl/en/persons/a7490e9a-a51d-48a6-ad0f-4e295a3fd29e"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-2391-0384": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0003-2760-7702": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0000-0003-2878-4049": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://www.linkedin.com/in/aishwarya-iyer-5a7545173/",
    "https://github.com/ashviyer"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-2940-8926": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://github.com/ayushi-agrawal-gladstone"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-3213-4495": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "http://www.linkedin.com/in/ana-claudia-sima"
   ]
  },
  "orcid-urls:https://orcid.org/0000-0003-4250-4584": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "http://www.birmingham.ac.uk/schools/gees/people/profile.aspx?ReferenceId=56477",
    "https://www.linkedin.com/in/iseult-lynch-b5856910/",
@@ -2575,33 +2589,33 @@
   ]
  },
  "orcid-urls:https://orcid.org/0009-0002-4110-241X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    "https://secantox.weebly.com/people.html"
   ]
  },
  "orcid-urls:https://orcid.org/0009-0002-7664-0058": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0009-0003-1183-4991": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0009-0005-3680-0645": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0009-0007-1364-797X": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "orcid-urls:https://orcid.org/0009-0007-2045-4009": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "repository:BioDataFuse/biodatafuseUI": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Vue",
@@ -2779,7 +2793,7 @@
   }
  },
  "repository:BioDataFuse/pyBiodatafuse": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Python",
@@ -2827,7 +2841,7 @@
   }
  },
  "repository:VHP4Safety/AOP-Suite": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:JavaScript",
@@ -3035,7 +3049,7 @@
   }
  },
  "repository:VHP4Safety/virtual-human-platform": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:JavaScript",
@@ -3064,7 +3078,7 @@
   }
  },
  "repository:bridgedb/docker": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Shell",
@@ -3086,7 +3100,7 @@
   }
  },
  "repository:cnvpathwayatlas/cnv-website": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:JavaScript",
@@ -3109,7 +3123,7 @@
   }
  },
  "repository:enanomapper/ontologies": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Python",
@@ -3133,7 +3147,7 @@
   }
  },
  "repository:jmillanacosta/mapkgsutils": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Python",
@@ -3180,7 +3194,7 @@
   }
  },
  "repository:jmillanacosta/pyaop": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Python"
@@ -3217,7 +3231,7 @@
   }
  },
  "repository:jmillanacosta/pysec2pri": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Python",
@@ -3276,7 +3290,7 @@
   }
  },
  "repository:jmillanacosta/rdfsolve": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:Jupyter Notebook",
@@ -3357,7 +3371,7 @@
   }
  },
  "repository:jmillanacosta/seejobs": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "languages": [
     "topic:JavaScript",
@@ -3376,84 +3390,84 @@
   }
  },
  "wikidata-property:P1006": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Nationale Thesaurus voor Auteursnamen ID",
    "pattern": "https://data.bibliotheken.nl/id/thes/p$1"
   }
  },
  "wikidata-property:P1015": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "BIBSYS ID",
    "pattern": "https://authority.bibsys.no/authority/rest/authorities/html/$1"
   }
  },
  "wikidata-property:P10283": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "OpenAlex ID",
    "pattern": "https://openalex.org/$1"
   }
  },
  "wikidata-property:P1053": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Web of Science ResearcherID",
    "pattern": "https://www.webofscience.com/wos/author/record/$1"
   }
  },
  "wikidata-property:P10557": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Zotero ID",
    "pattern": "https://www.zotero.org/$1"
   }
  },
  "wikidata-property:P10832": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "WorldCat Entities ID",
    "pattern": "https://id.oclc.org/worldcat/entity/$1"
   }
  },
  "wikidata-property:P10861": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Springer Nature person ID",
    "pattern": "https://app.dimensions.ai/details/entities/publication/author/ur.$1"
   }
  },
  "wikidata-property:P10897": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "ORKG ID",
    "pattern": "https://orkg.org/resource/$1"
   }
  },
  "wikidata-property:P11245": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "YouTube handle",
    "pattern": "https://www.youtube.com/@$1"
   }
  },
  "wikidata-property:P11249": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "KBR person ID",
    "pattern": "https://uurl.kbr.be/aut/$1"
   }
  },
  "wikidata-property:P11496": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "CiNii Research ID",
    "pattern": "https://cir.nii.ac.jp/crid/$1"
   }
  },
  "wikidata-property:P1153": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Scopus author ID",
    "pattern": "https://www.scopus.com/authid/detail.uri?authorId=$1"
@@ -3467,147 +3481,147 @@
   }
  },
  "wikidata-property:P12022": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "iNaturalist user ID",
    "pattern": "https://www.inaturalist.org/people/$1"
   }
  },
  "wikidata-property:P12045": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Codeberg username",
    "pattern": "https://codeberg.org/$1"
   }
  },
  "wikidata-property:P12361": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Bluesky handle",
    "pattern": "https://wikidata-externalid-url.toolforge.org/?p=12361&url_prefix=https%3A%2F%2Fbsky.app%2Fprofile%2F&id=$1"
   }
  },
  "wikidata-property:P1280": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "CONOR.SI ID",
    "pattern": "https://plus-legacy.cobiss.net/cobiss/si/sl/conor/$1"
   }
  },
  "wikidata-property:P13049": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "DDB person (GND) ID",
    "pattern": "https://www.deutsche-digitale-bibliothek.de/person/gnd/$1"
   }
  },
  "wikidata-property:P13591": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Yale LUX ID",
    "pattern": "https://lux.collections.yale.edu/view/$1"
   }
  },
  "wikidata-property:P14252": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "PeerJ person ID",
    "pattern": "https://peerj.com/$1/"
   }
  },
  "wikidata-property:P1556": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "zbMATH author ID",
    "pattern": "https://zbmath.org/authors/?q=ai:$1"
   }
  },
  "wikidata-property:P1960": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Google Scholar author ID",
    "pattern": "https://scholar.google.com/citations?user=$1"
   }
  },
  "wikidata-property:P2002": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
-   "label": "X (Twitter) username",
+   "label": "X username",
    "pattern": "https://x.com/$1"
   }
  },
  "wikidata-property:P2013": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Facebook username",
    "pattern": "https://www.facebook.com/$1"
   }
  },
  "wikidata-property:P2037": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "GitHub account",
    "pattern": "https://github.com/$1"
   }
  },
  "wikidata-property:P2038": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "ResearchGate profile ID",
    "pattern": "https://www.researchgate.net/profile/$1"
   }
  },
  "wikidata-property:P213": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "ISNI",
    "pattern": "https://isni.org/isni/$1"
   }
  },
  "wikidata-property:P214": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "VIAF cluster ID",
    "pattern": "https://viaf.org/en/viaf/$1"
   }
  },
  "wikidata-property:P227": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "GND ID",
    "pattern": "https://d-nb.info/gnd/$1"
   }
  },
  "wikidata-property:P2381": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Academic Tree ID",
    "pattern": "https://academictree.org/math/peopleinfo.php?pid=$1"
   }
  },
  "wikidata-property:P2397": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "YouTube channel ID",
    "pattern": "https://www.youtube.com/channel/$1"
   }
  },
  "wikidata-property:P244": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Library of Congress Authorities ID",
    "pattern": "https://id.loc.gov/authorities/$1"
   }
  },
  "wikidata-property:P2456": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "DBLP author ID",
    "pattern": "https://dblp.org/pid/$1"
   }
  },
  "wikidata-property:P2671": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Google Knowledge Graph ID",
    "pattern": "https://www.google.com/search?kgmid=$1"
@@ -3621,49 +3635,49 @@
   }
  },
  "wikidata-property:P2798": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Loop ID",
    "pattern": "https://loop.frontiersin.org/people/$1/overview"
   }
  },
  "wikidata-property:P3829": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Publons author ID",
    "pattern": "https://publons.com/researcher/$1/"
   }
  },
  "wikidata-property:P3835": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Mendeley person ID",
    "pattern": "https://web.archive.org/web/*/https://www.mendeley.com/profiles/$1/"
   }
  },
  "wikidata-property:P4012": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Semantic Scholar author ID",
    "pattern": "https://www.semanticscholar.org/author/-/$1"
   }
  },
  "wikidata-property:P4033": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Mastodon address",
    "pattern": "https://fedirect.toolforge.org/?id=$1"
   }
  },
  "wikidata-property:P4174": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Wikimedia username",
    "pattern": "https://meta.wikimedia.org/wiki/Special:CentralAuth/$1"
   }
  },
  "wikidata-property:P4232": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Figshare author ID",
    "pattern": "https://figshare.com/authors/wd/$1"
@@ -3677,7 +3691,7 @@
   }
  },
  "wikidata-property:P4419": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Videolectures ID",
    "pattern": "https://videolectures.net/$1/"
@@ -3691,14 +3705,14 @@
   }
  },
  "wikidata-property:P496": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "ORCID iD",
    "pattern": "https://orcid.org/$1"
   }
  },
  "wikidata-property:P5029": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Researchmap ID",
    "pattern": "https://researchmap.jp/$1"
@@ -3719,42 +3733,42 @@
   }
  },
  "wikidata-property:P6023": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "ResearchGate contributions ID",
    "pattern": "https://www.researchgate.net/scientific-contributions/$1"
   }
  },
  "wikidata-property:P6178": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Dimensions author ID",
    "pattern": "https://app.dimensions.ai/details/entities/publication/author/ur.$1"
   }
  },
  "wikidata-property:P6366": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Microsoft Academic ID (discontinued)",
    "pattern": "https://web.archive.org/web/https://academic.microsoft.com/v2/detail/$1"
   }
  },
  "wikidata-property:P6634": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "LinkedIn personal profile ID",
    "pattern": "https://www.linkedin.com/in/$1/"
   }
  },
  "wikidata-property:P6660": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "Rxivist author ID",
    "pattern": "https://rxivist.org/authors/$1"
   }
  },
  "wikidata-property:P691": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "NL CR AUT ID",
    "pattern": "https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=$1"
@@ -3768,7 +3782,7 @@
   }
  },
  "wikidata-property:P7449": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "NARCIS researcher ID",
    "pattern": "https://web.archive.org/web/*/https://www.narcis.nl/person/RecordID/$1"
@@ -3782,7 +3796,7 @@
   }
  },
  "wikidata-property:P7783": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "J-GLOBAL ID",
    "pattern": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=$1"
@@ -3796,11 +3810,11 @@
   }
  },
  "wikidata-property:P8446": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": null
  },
  "wikidata-property:P8827": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "GitLab.com username",
    "pattern": "https://gitlab.com/$1"
@@ -3814,21 +3828,21 @@
   }
  },
  "wikidata-property:P8980": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "KANTO ID",
    "pattern": "https://urn.fi/URN:NBN:fi:au:finaf:$1"
   }
  },
  "wikidata-property:P9776": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": {
    "label": "e-Rad researcher number",
    "pattern": "https://nrid.nii.ac.jp/ja/nrid/10000$1"
   }
  },
  "wikidata-statements:Q100409486": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -3850,7 +3864,7 @@
   ]
  },
  "wikidata-statements:Q114718357": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -3872,7 +3886,7 @@
   ]
  },
  "wikidata-statements:Q116446553": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -3960,7 +3974,7 @@
   ]
  },
  "wikidata-statements:Q117834010": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4021,7 +4035,7 @@
   ]
  },
  "wikidata-statements:Q118146531": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -4068,7 +4082,7 @@
   ]
  },
  "wikidata-statements:Q123631021": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4100,7 +4114,7 @@
   ]
  },
  "wikidata-statements:Q123631063": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4122,7 +4136,7 @@
   ]
  },
  "wikidata-statements:Q124399961": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4153,7 +4167,7 @@
   ]
  },
  "wikidata-statements:Q127038569": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4204,7 +4218,7 @@
   ]
  },
  "wikidata-statements:Q130642378": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4257,7 +4271,7 @@
   ]
  },
  "wikidata-statements:Q136396711": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4279,7 +4293,7 @@
   ]
  },
  "wikidata-statements:Q140771297": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4302,7 +4316,7 @@
   ]
  },
  "wikidata-statements:Q19845608": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4385,7 +4399,7 @@
   ]
  },
  "wikidata-statements:Q19845625": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -4684,7 +4698,7 @@
   ]
  },
  "wikidata-statements:Q19845641": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -4916,7 +4930,7 @@
   ]
  },
  "wikidata-statements:Q19851164": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -5064,7 +5078,7 @@
   ]
  },
  "wikidata-statements:Q20895241": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -5428,8 +5442,36 @@
     ],
     "label": "country of citizenship",
     "property": "http://www.wikidata.org/entity/P27",
+    "value": "http://www.wikidata.org/entity/Q183",
+    "value_label": "Germany",
+    "value_type": "https://schema.org/Country"
+   },
+   {
+    "equivalent": [
+     "https://schema.org/addressCountry",
+     "https://schema.org/isPartOf",
+     "https://schema.org/itemLocation",
+     "https://schema.org/location",
+     "https://schema.org/nationality"
+    ],
+    "label": "country of citizenship",
+    "property": "http://www.wikidata.org/entity/P27",
     "value": "http://www.wikidata.org/entity/Q29999",
     "value_label": "Kingdom of the Netherlands",
+    "value_type": "https://schema.org/Country"
+   },
+   {
+    "equivalent": [
+     "https://schema.org/addressCountry",
+     "https://schema.org/isPartOf",
+     "https://schema.org/itemLocation",
+     "https://schema.org/location",
+     "https://schema.org/nationality"
+    ],
+    "label": "country of citizenship",
+    "property": "http://www.wikidata.org/entity/P27",
+    "value": "http://www.wikidata.org/entity/Q34",
+    "value_label": "Sweden",
     "value_type": "https://schema.org/Country"
    },
    {
@@ -5545,11 +5587,21 @@
     "label": "social media followers",
     "property": "http://www.wikidata.org/entity/P8687",
     "value": "4597"
+   },
+   {
+    "equivalent": [
+     "https://schema.org/itemLocation",
+     "https://schema.org/location"
+    ],
+    "label": "work location",
+    "property": "http://www.wikidata.org/entity/P937",
+    "value": "http://www.wikidata.org/entity/Q1309",
+    "value_label": "Maastricht"
    }
   ]
  },
  "wikidata-statements:Q27061849": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -5822,7 +5874,7 @@
   ]
  },
  "wikidata-statements:Q27987764": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -5973,7 +6025,7 @@
   ]
  },
  "wikidata-statements:Q28025534": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6147,7 +6199,7 @@
   ]
  },
  "wikidata-statements:Q28530149": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6282,7 +6334,7 @@
   ]
  },
  "wikidata-statements:Q28530416": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6430,7 +6482,7 @@
   ]
  },
  "wikidata-statements:Q28541054": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6483,7 +6535,7 @@
   ]
  },
  "wikidata-statements:Q28651697": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6627,7 +6679,7 @@
   ]
  },
  "wikidata-statements:Q28865047": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6700,7 +6752,7 @@
   ]
  },
  "wikidata-statements:Q39585759": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -6791,11 +6843,21 @@
     "property": "http://www.wikidata.org/entity/P735",
     "value": "http://www.wikidata.org/entity/Q18002399",
     "value_label": "Martin"
+   },
+   {
+    "equivalent": [
+     "https://schema.org/itemLocation",
+     "https://schema.org/location"
+    ],
+    "label": "work location",
+    "property": "http://www.wikidata.org/entity/P937",
+    "value": "http://www.wikidata.org/entity/Q34713",
+    "value_label": "Salzburg"
    }
   ]
  },
  "wikidata-statements:Q42369611": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -6956,7 +7018,7 @@
   ]
  },
  "wikidata-statements:Q43370277": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -7026,7 +7088,7 @@
   ]
  },
  "wikidata-statements:Q43744369": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -7178,7 +7240,7 @@
   ]
  },
  "wikidata-statements:Q45351113": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -7230,7 +7292,7 @@
   ]
  },
  "wikidata-statements:Q45907528": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -7934,7 +7996,7 @@
   ]
  },
  "wikidata-statements:Q51602692": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -8182,7 +8244,7 @@
   ]
  },
  "wikidata-statements:Q54302726": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8249,7 +8311,7 @@
   ]
  },
  "wikidata-statements:Q54303216": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8360,7 +8422,7 @@
   ]
  },
  "wikidata-statements:Q55453416": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -8501,7 +8563,7 @@
   ]
  },
  "wikidata-statements:Q56459199": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8554,7 +8616,7 @@
   ]
  },
  "wikidata-statements:Q56510144": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8576,7 +8638,7 @@
   ]
  },
  "wikidata-statements:Q56888653": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8622,7 +8684,7 @@
   ]
  },
  "wikidata-statements:Q57058833": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8709,11 +8771,21 @@
     "property": "http://www.wikidata.org/entity/P735",
     "value": "http://www.wikidata.org/entity/Q18924997",
     "value_label": "Ulrike"
+   },
+   {
+    "equivalent": [
+     "https://schema.org/itemLocation",
+     "https://schema.org/location"
+    ],
+    "label": "work location",
+    "property": "http://www.wikidata.org/entity/P937",
+    "value": "http://www.wikidata.org/entity/Q2966",
+    "value_label": "Heidelberg"
    }
   ]
  },
  "wikidata-statements:Q58484212": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8778,7 +8850,7 @@
   ]
  },
  "wikidata-statements:Q59490274": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8833,7 +8905,7 @@
   ]
  },
  "wikidata-statements:Q63958202": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -8894,7 +8966,7 @@
   ]
  },
  "wikidata-statements:Q70206064": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [],
@@ -9012,7 +9084,7 @@
   ]
  },
  "wikidata-statements:Q86442640": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -9099,7 +9171,7 @@
   ]
  },
  "wikidata-statements:Q88046313": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -9150,7 +9222,7 @@
   ]
  },
  "wikidata-statements:Q89321648": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -9204,7 +9276,7 @@
   ]
  },
  "wikidata-statements:Q89571039": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -9367,7 +9439,7 @@
   ]
  },
  "wikidata-statements:Q92186214": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -9429,7 +9501,7 @@
   ]
  },
  "wikidata-statements:Q96189622": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "equivalent": [
@@ -9480,19 +9552,19 @@
   ]
  },
  "wikidata-work:10.1016/j.toxlet.2025.07.1074": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "wikidata-work:10.1038/s41597-026-07345-6": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "wikidata-work:10.1093/bioinformatics/btag064": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "wikidata-work:10.1093/nar/gkad960": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "item": "http://www.wikidata.org/entity/Q116446553",
@@ -9708,11 +9780,11 @@
   ]
  },
  "wikidata-work:10.24406/publica-8969": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "wikidata-work:10.3389/fphy.2023.1271842": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "item": "http://www.wikidata.org/entity/Q116446553",
@@ -9834,7 +9906,7 @@
   ]
  },
  "wikidata-work:10.37044/osf.io/8qeh5_v1": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "item": "http://www.wikidata.org/entity/Q116446553",
@@ -9906,11 +9978,11 @@
   ]
  },
  "wikidata-work:10.37044/osf.io/ptmg5_v1": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": []
  },
  "wikidata-work:10.37044/osf.io/un2rw": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "item": "http://www.wikidata.org/entity/Q116446553",
@@ -10054,7 +10126,7 @@
   ]
  },
  "wikidata:Q100409486": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10070,7 +10142,7 @@
   ]
  },
  "wikidata:Q114718357": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10086,7 +10158,7 @@
   ]
  },
  "wikidata:Q116446553": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "jmillanacosta",
@@ -10107,7 +10179,7 @@
   ]
  },
  "wikidata:Q117834010": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10123,7 +10195,7 @@
   ]
  },
  "wikidata:Q118146531": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10139,7 +10211,7 @@
   ]
  },
  "wikidata:Q123631021": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10155,7 +10227,7 @@
   ]
  },
  "wikidata:Q123631063": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10171,7 +10243,7 @@
   ]
  },
  "wikidata:Q124399961": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10187,7 +10259,7 @@
   ]
  },
  "wikidata:Q127038569": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10203,7 +10275,7 @@
   ]
  },
  "wikidata:Q130642378": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "hasanbalci",
@@ -10229,7 +10301,7 @@
   ]
  },
  "wikidata:Q136396711": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10245,7 +10317,7 @@
   ]
  },
  "wikidata:Q140771297": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10269,7 +10341,7 @@
   ]
  },
  "wikidata:Q19845608": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10293,7 +10365,7 @@
   ]
  },
  "wikidata:Q19845625": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "andrawaag",
@@ -10390,7 +10462,7 @@
   ]
  },
  "wikidata:Q19845641": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "Chris-Evelo",
@@ -10479,7 +10551,7 @@
   ]
  },
  "wikidata:Q19851164": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10531,7 +10603,7 @@
   ]
  },
  "wikidata:Q20895241": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "egonw",
@@ -10677,7 +10749,7 @@
   ]
  },
  "wikidata:Q27061849": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "vedina",
@@ -10832,7 +10904,7 @@
   ]
  },
  "wikidata:Q27987764": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "mkutmon",
@@ -10886,7 +10958,7 @@
   ]
  },
  "wikidata:Q28025534": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -10943,7 +11015,7 @@
   ]
  },
  "wikidata:Q28530149": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11019,7 +11091,7 @@
   ]
  },
  "wikidata:Q28530416": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11091,7 +11163,7 @@
   ]
  },
  "wikidata:Q28541054": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11119,7 +11191,7 @@
   ]
  },
  "wikidata:Q28651697": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11196,7 +11268,7 @@
   ]
  },
  "wikidata:Q28865047": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11236,7 +11308,7 @@
   ]
  },
  "wikidata:Q39585759": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11280,7 +11352,7 @@
   ]
  },
  "wikidata:Q42369611": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11321,7 +11393,7 @@
   ]
  },
  "wikidata:Q43370277": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11345,7 +11417,7 @@
   ]
  },
  "wikidata:Q43744369": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11385,7 +11457,7 @@
   ]
  },
  "wikidata:Q45351113": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11413,7 +11485,7 @@
   ]
  },
  "wikidata:Q45907528": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "larsgw",
@@ -11596,7 +11668,7 @@
   ]
  },
  "wikidata:Q51602692": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "labra",
@@ -11803,7 +11875,7 @@
   ]
  },
  "wikidata:Q54302726": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11827,7 +11899,7 @@
   ]
  },
  "wikidata:Q54303216": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "gkoutos",
@@ -11860,7 +11932,7 @@
   ]
  },
  "wikidata:Q55453416": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11885,7 +11957,7 @@
   ]
  },
  "wikidata:Q56459199": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11913,7 +11985,7 @@
   ]
  },
  "wikidata:Q56510144": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11933,7 +12005,7 @@
   ]
  },
  "wikidata:Q56888653": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11961,7 +12033,7 @@
   ]
  },
  "wikidata:Q57058833": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -11989,7 +12061,7 @@
   ]
  },
  "wikidata:Q58484212": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -12021,7 +12093,7 @@
   ]
  },
  "wikidata:Q59490274": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -12053,7 +12125,7 @@
   ]
  },
  "wikidata:Q63958202": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -12073,7 +12145,7 @@
   ]
  },
  "wikidata:Q70206064": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "YojanaGadiya",
@@ -12110,7 +12182,7 @@
   ]
  },
  "wikidata:Q86442640": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "ammar257ammar",
@@ -12143,7 +12215,7 @@
   ]
  },
  "wikidata:Q88046313": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -12163,7 +12235,7 @@
   ]
  },
  "wikidata:Q89321648": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "tabbassidaloii",
@@ -12196,7 +12268,7 @@
   ]
  },
  "wikidata:Q89571039": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "gh": "ozancinar",
@@ -12237,7 +12309,7 @@
   ]
  },
  "wikidata:Q92186214": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [
@@ -12257,7 +12329,7 @@
   ]
  },
  "wikidata:Q96189622": {
-  "checked": "2026-10-26",
+  "checked": "2026-11-30",
   "value": [
    {
     "ids": [

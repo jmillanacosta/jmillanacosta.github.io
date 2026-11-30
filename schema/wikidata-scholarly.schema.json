@@ -2680,13 +2680,13 @@
      "property_uri": "http://www.wikidata.org/prop/direct/P957",
      "subject": {
       "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q124306321",
+      "value": "http://www.wikidata.org/entity/Q127223057",
       "datatype": null,
       "language": null
      },
      "value": {
       "kind": "literal",
-      "value": "94-6473-361-6",
+      "value": "90-5278-050-1",
       "datatype": null,
       "language": null
      }
@@ -3913,10 +3913,10 @@
   "class_hierarchy": {},
   "shapes": null,
   "about": {
-   "schema_id": "e5f5f517-43d7-45cc-b11a-960106415b45",
+   "schema_id": "624e9fc4-636b-44f4-9571-28baad3dfb11",
    "schema_version": "",
-   "snapshot_id": "https://w3id.org/rdfsolve/snapshot/wikidata-scholarly/2026-11-23T06%3A30%3A56.545867%2B00%3A00",
-   "retrieved_at": "2026-11-23T06:30:56.545867+00:00",
+   "snapshot_id": "https://w3id.org/rdfsolve/snapshot/wikidata-scholarly/2026-11-30T06%3A37%3A14.435716%2B00%3A00",
+   "retrieved_at": "2026-11-30T06:37:14.435716+00:00",
    "content_sha256": null,
    "snapshot_identity_basis": "retrieval_record",
    "dataset_name": "wikidata-scholarly",
@@ -3929,7 +3929,7 @@
    "discovered_graphs": null,
    "ontology_graph_uris": null,
    "generated_by": "rdfsolve 0.1.0",
-   "generated_at": "2026-11-23T06:31:25.585425+00:00",
+   "generated_at": "2026-11-30T06:38:36.200491+00:00",
    "strategy": "miner/wikibase-scope",
    "source_version": null,
    "source_version_iri": null,
@@ -3943,9 +3943,9 @@
    "description": null,
    "rdfsolve_version": "0.1.0",
    "qlever_version": null,
-   "started_at": "2026-11-23T06:30:56.545867+00:00",
-   "finished_at": "2026-11-23T06:31:25.585425+00:00",
-   "total_duration_s": 29.04,
+   "started_at": "2026-11-30T06:37:14.435716+00:00",
+   "finished_at": "2026-11-30T06:38:36.200491+00:00",
+   "total_duration_s": 81.765,
    "class_entity_counts": {},
    "class_entity_count_states": {},
    "pattern_count": 93,

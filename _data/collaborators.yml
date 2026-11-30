@@ -147,46 +147,46 @@
   - url: https://openalex.org/A5063972221
     source: https://openalex.org/A5063972221
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q5566337
     value_label: Gladstone Institutes
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q185246
     value_label: Uppsala University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q19798802
     value_label: Kristina
 - id: https://orcid.org/0000-0001-5416-085X
@@ -232,64 +232,71 @@
   - url: https://openalex.org/A5028735728
     source: https://openalex.org/A5028735728
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1622272
     value_label: university teacher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q2919046
     value_label: biochemist
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q27265
     value_label: University of Salzburg
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P19
+    label: place of birth
+    equivalent:
     - https://schema.org/birthPlace
     - https://schema.org/itemLocation
     - https://schema.org/location
-    label: place of birth
-    property: http://www.wikidata.org/entity/P19
     value: http://www.wikidata.org/entity/Q483522
     value_label: Villach
     value_type: https://schema.org/City
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '1970-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q18002399
     value_label: Martin
+  - property: http://www.wikidata.org/entity/P937
+    label: work location
+    equivalent:
+    - https://schema.org/itemLocation
+    - https://schema.org/location
+    value: http://www.wikidata.org/entity/Q34713
+    value_label: Salzburg
 - id: https://orcid.org/0000-0001-5706-2163
   names:
   - name: Alexander R. Pico
@@ -317,7 +324,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q28530149
   - url: https://x.com/xanderpico
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q28530149
   - url: https://www.researchgate.net/profile/Alexander_Pico
     label: ResearchGate profile ID
@@ -352,90 +359,90 @@
   - url: https://openalex.org/A5070456387
     source: https://openalex.org/A5070456387
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q20739288
     value_label: neurobiologist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q2919046
     value_label: biochemist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q41546637
     value_label: Wikimedian
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q5566337
     value_label: Gladstone Institutes
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q30
     value_label: United States
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q270272
     value_label: The Rockefeller University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q766145
     value_label: University of Oregon
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q36912280
     value_label: Pico
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q923
     value_label: Alexander
 - id: https://orcid.org/0000-0001-5934-3559
@@ -451,60 +458,60 @@
   - url: https://openalex.org/A5059247283
     source: https://openalex.org/A5059247283
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q482980
     value_label: author
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q165980
     value_label: University of Vienna
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845663
     value_label: University of Vienna, Department of Pharmaceutical Chemistry, Althanstrasse 14, 1090
       Vienna, Austria
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q19845713
     value_label: Digles
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q1096053
     value_label: Daniela
 - id: https://orcid.org/0000-0001-6125-6147
   profiles:
-  - url: https://openalex.org/A5114530520
-    source: https://openalex.org/A5114530520
+  - url: https://openalex.org/A5092764352
+    source: https://openalex.org/A5092764352
 - id: https://orcid.org/0000-0001-6611-7883
   names:
   - name: DominikMartinat
@@ -527,37 +534,37 @@
   contributes:
   - biodatafuse
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q12764792
     value_label: doctoral student
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q13360278
     value_label: Faculty of Science, Palacký University Olomouc
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q13360278
     value_label: Faculty of Science, Palacký University Olomouc
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q18199009
     value_label: Dominik
 - id: https://orcid.org/0000-0001-7542-0286
@@ -712,336 +719,365 @@
   - enanomapper
   - bridgedb
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q128570
     value_label: bioinformatics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q2329
     value_label: chemistry
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q309823
     value_label: open science
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q54837
     value_label: Semantic Web
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q910164
     value_label: cheminformatics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1026
     label: academic thesis
-    property: http://www.wikidata.org/entity/P1026
+    equivalent: []
     value: http://www.wikidata.org/entity/Q25713029
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q2732142
     value_label: statistician
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q41546637
     value_label: Wikimedian
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q482980
     value_label: author
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q5482740
     value_label: programmer
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q593644
     value_label: chemist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q864503
     value_label: biologist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q876864
     value_label: editing staff
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q185246
     value_label: Uppsala University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q219564
     value_label: Karolinska Institutet
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q35794
     value_label: University of Cambridge
     value_type: https://schema.org/EducationalOrganization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q422208
     value_label: Wageningen University & Research
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q54096
     value_label: University of Cologne
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1411
     label: nominated for
-    property: http://www.wikidata.org/entity/P1411
+    equivalent: []
     value: http://www.wikidata.org/entity/Q119882229
     value_label: Excellence in Biocuration Advanced Career Award
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q1860
     value_label: English
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q188
     value_label: German
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q7411
     value_label: Dutch
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P1581
     label: official blog URL
-    property: http://www.wikidata.org/entity/P1581
+    equivalent:
+    - https://schema.org/url
     value: https://chem-bla-ics.linkedchemistry.info/
-  - equivalent:
-    - https://schema.org/award
+  - property: http://www.wikidata.org/entity/P166
     label: award received
-    property: http://www.wikidata.org/entity/P166
+    equivalent:
+    - https://schema.org/award
     value: http://www.wikidata.org/entity/Q45315956
     value_label: Blue Obelisk Award
-  - equivalent:
-    - https://schema.org/image
+  - property: http://www.wikidata.org/entity/P18
     label: image
-    property: http://www.wikidata.org/entity/P18
+    equivalent:
+    - https://schema.org/image
     value: http://commons.wikimedia.org/wiki/Special:FilePath/Egon%20Willighagen.jpg
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q27061944
     value_label: Lutgarde Buydens
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q27134800
     value_label: Ron Wehrens
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q908710
     value_label: Peter Murray-Rust
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q116446553
     value_label: Javier Millán Acosta
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845625
     value_label: Andra Waagmeester
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q29998663
     value_label: Ryan Miller
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q42369611
     value_label: Marvin Martens
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q43744369
     value_label: Denise Slenter
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q86442640
     value_label: Ammar Ammar
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P19
+    label: place of birth
+    equivalent:
     - https://schema.org/birthPlace
     - https://schema.org/itemLocation
     - https://schema.org/location
-    label: place of birth
-    property: http://www.wikidata.org/entity/P19
     value: http://www.wikidata.org/entity/Q1310
     value_label: Arnhem
     value_type: https://schema.org/City
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
+    value: http://www.wikidata.org/entity/Q183
+    value_label: Germany
+    value_type: https://schema.org/Country
+  - property: http://www.wikidata.org/entity/P27
     label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
+    equivalent:
+    - https://schema.org/addressCountry
+    - https://schema.org/isPartOf
+    - https://schema.org/itemLocation
+    - https://schema.org/location
+    - https://schema.org/nationality
     value: http://www.wikidata.org/entity/Q29999
     value_label: Kingdom of the Netherlands
     value_type: https://schema.org/Country
-  - equivalent:
-    - https://schema.org/sameAs
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
+    - https://schema.org/addressCountry
+    - https://schema.org/isPartOf
+    - https://schema.org/itemLocation
+    - https://schema.org/location
+    - https://schema.org/nationality
+    value: http://www.wikidata.org/entity/Q34
+    value_label: Sweden
+    value_type: https://schema.org/Country
+  - property: http://www.wikidata.org/entity/P2888
     label: exact match
-    property: http://www.wikidata.org/entity/P2888
+    equivalent:
+    - https://schema.org/sameAs
     value: https://w3id.org/scholarlydata/person/egon-willighagen
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#string
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P373
     label: Commons category
-    property: http://www.wikidata.org/entity/P373
+    equivalent: []
     value: Egon Willighagen
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#string
+  - property: http://www.wikidata.org/entity/P463
+    label: member of
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/isPartOf
     - https://schema.org/memberOf
-    label: member of
-    property: http://www.wikidata.org/entity/P463
     value: http://www.wikidata.org/entity/Q2066202
     value_label: Royal Netherlands Chemical Society
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P5008
     label: on focus list of Wikimedia project
-    property: http://www.wikidata.org/entity/P5008
+    equivalent: []
     value: http://www.wikidata.org/entity/Q87748614
     value_label: WikiProject COVID-19
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '1974-10-27T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q632004
     value_label: Radboud University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q20895523
     value_label: Willighagen
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q20000517
     value_label: Lennert
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q987902
     value_label: Egon
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P800
     label: notable work
-    property: http://www.wikidata.org/entity/P800
+    equivalent: []
     value: http://www.wikidata.org/entity/Q2383032
     value_type: https://schema.org/Project
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://egonw.github.io/
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '4597'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P937
+    label: work location
+    equivalent:
+    - https://schema.org/itemLocation
+    - https://schema.org/location
+    value: http://www.wikidata.org/entity/Q1309
+    value_label: Maastricht
 - id: https://orcid.org/0000-0001-7883-3756
   names:
   - name: Shuichi Kawashima
@@ -1061,49 +1097,49 @@
   - url: https://openalex.org/A5039336067
     source: https://openalex.org/A5039336067
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q11346475
     value_label: Database Division for Life Science
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q11492802
     value_label: Research Organization of Information and Systems
     value_type: https://schema.org/ResearchOrganization
-  - datatype: http://www.w3.org/1999/02/22-rdf-syntax-ns#langString
+  - property: http://www.wikidata.org/entity/P1559
+    label: name in native language
     equivalent:
     - https://schema.org/name
-    label: name in native language
-    language: ja
-    property: http://www.wikidata.org/entity/P1559
     value: 川島秀一
-  - equivalent:
+    language: ja
+    datatype: http://www.w3.org/1999/02/22-rdf-syntax-ns#langString
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q17
     value_label: Japan
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0001-8319-7758
@@ -1136,33 +1172,33 @@
   contributes:
   - biodatafuse
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q43
     value_label: Turkey
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://hasanbalci.github.io/
 - id: https://orcid.org/0000-0001-8449-1318
   names:
@@ -1202,108 +1238,108 @@
   - url: http://www.scopus.com/authid/detail.url?authorId=56708961400
     label: Scopus Author ID
     source: https://orcid.org/0000-0001-8449-1318
-  - url: https://openalex.org/A5136731725
-    source: https://openalex.org/A5136731725
+  - url: https://openalex.org/A5071903823
+    source: https://openalex.org/A5071903823
   contributes:
   - biodatafuse
   - enanomapper
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q12149006
     value_label: metabolomics
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q2904006
     value_label: bioinformatician
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q593644
     value_label: chemist
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845641
     value_label: Chris T. Evelo
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q20895241
     value_label: Egon Willighagen
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q29999
     value_label: Kingdom of the Netherlands
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P5008
     label: on focus list of Wikimedia project
-    property: http://www.wikidata.org/entity/P5008
+    equivalent: []
     value: http://www.wikidata.org/entity/Q60687720
     value_label: gender gap on Dutch Wikipedia
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q214341
     value_label: University of Amsterdam
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q280824
     value_label: Eindhoven University of Technology
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q1193018
     value_label: Denise
 - id: https://orcid.org/0000-0001-8501-7319
@@ -1324,16 +1360,16 @@
   - url: https://openalex.org/A5034175804
     source: https://openalex.org/A5034175804
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0001-8907-5348
@@ -1386,7 +1422,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q51602692
   - url: https://x.com/jelabra
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q51602692
   - url: https://www.researchgate.net/profile/Jose-Labra-Gayo
     label: ResearchGate profile ID
@@ -1430,170 +1466,170 @@
   - url: https://openalex.org/A5017967454
     source: https://openalex.org/A5017967454
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q21198
     value_label: computer science
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q54837
     value_label: Semantic Web
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q80993
     value_label: software engineering
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q9143
     value_label: programming language
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1622272
     value_label: university teacher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q81096
     value_label: engineer
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q82594
     value_label: computer scientist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q901
     value_label: scientist
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q2303432
     value_label: University of Oviedo
     value_type: https://schema.org/Collection
-  - equivalent:
-    - https://schema.org/isPartOf
+  - property: http://www.wikidata.org/entity/P1344
     label: participant in
-    property: http://www.wikidata.org/entity/P1344
+    equivalent:
+    - https://schema.org/isPartOf
     value: http://www.wikidata.org/entity/Q44062313
     value_type: https://schema.org/Hackathon
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q1321
     value_label: Spanish
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q1860
     value_label: English
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/image
+  - property: http://www.wikidata.org/entity/P18
     label: image
-    property: http://www.wikidata.org/entity/P18
+    equivalent:
+    - https://schema.org/image
     value: http://commons.wikimedia.org/wiki/Special:FilePath/Jose%20Emilio%20Labra%20Gayo.png
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P19
+    label: place of birth
+    equivalent:
     - https://schema.org/birthPlace
     - https://schema.org/itemLocation
     - https://schema.org/location
-    label: place of birth
-    property: http://www.wikidata.org/entity/P19
     value: http://www.wikidata.org/entity/Q14317
     value_label: Oviedo
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P1950
+    label: second family name in Spanish name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: second family name in Spanish name
-    property: http://www.wikidata.org/entity/P1950
     value: http://www.wikidata.org/entity/Q36943791
     value_label: Gayo
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q29
     value_label: Spain
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '1969-01-01T00:00:00Z'
-  - equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P6104
     label: maintained by WikiProject
-    property: http://www.wikidata.org/entity/P6104
+    equivalent: []
     value: http://www.wikidata.org/entity/Q8487137
     value_label: WikiProject Mathematics
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q11681590
     value_label: Escuela de Ingeniería Informática (Universidad de Oviedo)
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q37458333
     value_label: Labra
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q97582349
     value_label: José Emilio
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: http://di002.edv.uniovi.es/~labra/
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: http://labra.weso.es
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '104'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '105'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0001-9773-4008
   names:
   - name: Andra Waagmeester
@@ -1613,7 +1649,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q19845625
   - url: https://x.com/andrawaag
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q19845625
   - url: https://www.youtube.com/channel/UCflBtXUtiSUaUl4ySVGApfw
     label: YouTube channel ID
@@ -1666,206 +1702,206 @@
   - url: https://openalex.org/A5048705669
     source: https://openalex.org/A5048705669
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q1048526
     value_label: biomedical informatics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q54837
     value_label: Semantic Web
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q864269
     value_label: biodiversity informatics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1026
     label: academic thesis
-    property: http://www.wikidata.org/entity/P1026
+    equivalent: []
     value: http://www.wikidata.org/entity/Q124306321
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q901
     value_label: scientist
-  - equivalent:
-    - https://schema.org/isPartOf
+  - property: http://www.wikidata.org/entity/P1344
     label: participant in
-    property: http://www.wikidata.org/entity/P1344
+    equivalent:
+    - https://schema.org/isPartOf
     value: http://www.wikidata.org/entity/Q37807682
     value_label: WikidataCon 2017
-  - equivalent:
-    - https://schema.org/isPartOf
+  - property: http://www.wikidata.org/entity/P1344
     label: participant in
-    property: http://www.wikidata.org/entity/P1344
+    equivalent:
+    - https://schema.org/isPartOf
     value: http://www.wikidata.org/entity/Q42449814
     value_label: WikidataCon 2019
-  - equivalent:
-    - https://schema.org/isPartOf
+  - property: http://www.wikidata.org/entity/P1344
     label: participant in
-    property: http://www.wikidata.org/entity/P1344
+    equivalent:
+    - https://schema.org/isPartOf
     value: http://www.wikidata.org/entity/Q44062313
     value_type: https://schema.org/Hackathon
-  - equivalent:
-    - https://schema.org/isPartOf
+  - property: http://www.wikidata.org/entity/P1344
     label: participant in
-    property: http://www.wikidata.org/entity/P1344
+    equivalent:
+    - https://schema.org/isPartOf
     value: http://www.wikidata.org/entity/Q56236021
     value_label: 11th International SWAT4HCLS conference
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q150
     value_label: French
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q1860
     value_label: English
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q33989
     value_label: Sranan Tongo
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q7411
     value_label: Dutch
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q130279433
     value_label: Department of Medical Informatics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q28381786
     value_label: Micelio
-  - equivalent:
-    - https://schema.org/image
+  - property: http://www.wikidata.org/entity/P18
     label: image
-    property: http://www.wikidata.org/entity/P18
+    equivalent:
+    - https://schema.org/image
     value: http://commons.wikimedia.org/wiki/Special:FilePath/Andra%20Waagmeester%202024.jpg
-  - equivalent:
-    - https://schema.org/image
+  - property: http://www.wikidata.org/entity/P18
     label: image
-    property: http://www.wikidata.org/entity/P18
+    equivalent:
+    - https://schema.org/image
     value: http://commons.wikimedia.org/wiki/Special:FilePath/Andra%20Waagmeester-IMG%201302.JPG
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845641
     value_label: Chris T. Evelo
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19851164
     value_label: Susan Coort
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q20895241
     value_label: Egon Willighagen
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P19
+    label: place of birth
+    equivalent:
     - https://schema.org/birthPlace
     - https://schema.org/itemLocation
     - https://schema.org/location
-    label: place of birth
-    property: http://www.wikidata.org/entity/P19
     value: http://www.wikidata.org/entity/Q803
     value_label: Utrecht
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q29999
     value_label: Kingdom of the Netherlands
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#string
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P373
     label: Commons category
-    property: http://www.wikidata.org/entity/P373
+    equivalent: []
     value: Andra Waagmeester
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#string
+  - property: http://www.wikidata.org/entity/P551
+    label: residence
+    equivalent:
     - https://schema.org/homeLocation
     - https://schema.org/itemLocation
     - https://schema.org/location
-    label: residence
-    property: http://www.wikidata.org/entity/P551
     value: http://www.wikidata.org/entity/Q31
     value_label: Belgium
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P553
     label: website account on
-    property: http://www.wikidata.org/entity/P553
+    equivalent: []
     value: http://www.wikidata.org/entity/Q16958215
     value_label: iNaturalist
     value_type: https://schema.org/MobileApplication
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q214341
     value_label: University of Amsterdam
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q17538781
     value_label: Waagmeester
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q19845682
     value_label: Andra
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '177'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-1297-3104
   names:
   - name: Anastasios G Papadiamantis
@@ -1876,19 +1912,19 @@
   - url: http://www.cienciavitae.pt//AD1B-51B5-BE7E
     label: Ciência ID
     source: https://orcid.org/0000-0002-1297-3104
-  - url: https://openalex.org/A5140909346
-    source: https://openalex.org/A5140909346
+  - url: https://openalex.org/A5065261938
+    source: https://openalex.org/A5065261938
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0002-1849-5246
@@ -1907,33 +1943,33 @@
   - url: https://sciprofiles.com/profile/1291562
     label: SciProfiles
     source: https://orcid.org/0000-0002-1849-5246
-  - url: https://openalex.org/A5137692572
-    source: https://openalex.org/A5137692572
+  - url: https://openalex.org/A5018032298
+    source: https://openalex.org/A5018032298
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q35882291
     value_label: Exner
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q16428906
     value_label: Thomas
 - id: https://orcid.org/0000-0002-2061-091X
@@ -1969,72 +2005,72 @@
   - url: https://openalex.org/A5089900113
     source: https://openalex.org/A5089900113
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q223429
     value_label: University of Birmingham
     value_type: https://schema.org/EducationalOrganization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q30282345
     value_label: Medical Research Council Harwell
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q319761
     value_label: Aberystwyth University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q35794
     value_label: University of Cambridge
     value_type: https://schema.org/EducationalOrganization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q77084221
     value_label: Health Data Research UK
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q7894775
     value_label: University Hospitals Birmingham NHS Foundation Trust
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P5008
     label: on focus list of Wikimedia project
-    property: http://www.wikidata.org/entity/P5008
+    equivalent: []
     value: http://www.wikidata.org/entity/Q87748614
     value_label: WikiProject COVID-19
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q189022
     value_label: Imperial College London
     value_type: https://schema.org/EducationalOrganization
@@ -2068,7 +2104,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q28530416
   - url: https://x.com/pennynymark
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q28530416
   - url: https://www.google.com/search?kgmid=%2Fg%2F11f0zc1310
     label: Google Knowledge Graph ID
@@ -2094,103 +2130,103 @@
   - url: http://loop.frontiersin.org/people/586709/overview?referrer=orcid_profile
     label: Loop profile
     source: https://orcid.org/0000-0002-3435-7775
-  - url: https://openalex.org/A5061353760
-    source: https://openalex.org/A5061353760
+  - url: https://openalex.org/A5018763133
+    source: https://openalex.org/A5018763133
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q3126128
     value_label: geneticist
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q21015571
     value_label: Finnish Institute of Occupational Health
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q219564
     value_label: Karolinska Institutet
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q127218913
     value_label: TGX
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q219564
     value_label: Karolinska Institutet
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q34
     value_label: Sweden
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q28695
     value_label: University of Helsinki
     value_type: https://schema.org/Collection
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q39250026
     value_label: Nymark
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q18324373
     value_label: Penny
 - id: https://orcid.org/0000-0002-4166-7093
@@ -2232,56 +2268,56 @@
     label: WikiPathways
     kind: profile
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q20895241
     value_label: Egon Willighagen
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P1950
+    label: second family name in Spanish name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: second family name in Spanish name
-    property: http://www.wikidata.org/entity/P1950
     value: http://www.wikidata.org/entity/Q16148765
     value_label: Acosta
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q35675645
     value_label: Millán
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q1142232
     value_label: Javier
 - id: https://orcid.org/0000-0002-4322-6179
@@ -2316,7 +2352,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q27061849
   - url: https://x.com/10705013
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q27061849
   - url: https://www.researchgate.net/profile/Nina_Jeliazkova
     label: ResearchGate profile ID
@@ -2342,8 +2378,8 @@
   - url: http://loop.frontiersin.org/people/740592/overview?referrer=orcid_profile
     label: Loop profile
     source: https://orcid.org/0000-0002-4322-6179
-  - url: https://openalex.org/A5121185742
-    source: https://openalex.org/A5121185742
+  - url: https://openalex.org/A5056989071
+    source: https://openalex.org/A5056989071
   - url: https://twitter.com/10705013
     source: https://github.com/vedina
   - url: https://bsky.app/profile/n107055013.bsky.social
@@ -2351,74 +2387,74 @@
   contributes:
   - enanomapper
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q183888
     value_label: software developer
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q82594
     value_label: computer scientist
-  - equivalent:
-    - https://schema.org/award
+  - property: http://www.wikidata.org/entity/P166
     label: award received
-    property: http://www.wikidata.org/entity/P166
+    equivalent:
+    - https://schema.org/award
     value: http://www.wikidata.org/entity/Q45315956
     value_label: Blue Obelisk Award
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q219
     value_label: Bulgaria
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1342013
     value_label: Saint Petersburg State University of Information Technologies, Mechanics and Optics
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q1508902
     value_label: Nina
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '3'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '4'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-4409-1974
   names:
   - name: Rob Stierum
@@ -2435,17 +2471,17 @@
   - url: https://openalex.org/A5073178090
     source: https://openalex.org/A5073178090
   statements:
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1867222
     value_label: Netherlands Organisation for Applied Scientific Research
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0002-4693-0591
@@ -2464,46 +2500,46 @@
   - url: https://openalex.org/A5064769212
     source: https://openalex.org/A5064769212
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q5566337
     value_label: Gladstone Institutes
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q8843357
     value_label: Anders
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '20'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-4751-4637
   names:
   - name: Lars Willighagen
@@ -2529,7 +2565,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q45907528
   - url: https://x.com/larswillighagen
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q45907528
   - url: https://dblp.org/pid/236%2F1729
     label: DBLP author ID
@@ -2555,91 +2591,91 @@
   - url: https://openalex.org/A5090914801
     source: https://openalex.org/A5090914801
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q1026962
     value_label: digital humanities
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q7150
     value_label: ecology
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q5482740
     value_label: programmer
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q864503
     value_label: biologist
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P1581
     label: official blog URL
-    property: http://www.wikidata.org/entity/P1581
+    equivalent:
+    - https://schema.org/url
     value: https://larsgw.blogspot.com/
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P1581
     label: official blog URL
-    property: http://www.wikidata.org/entity/P1581
+    equivalent:
+    - https://schema.org/url
     value: https://larsgw.github.io/blog/
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q632004
     value_label: Radboud University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q20895523
     value_label: Willighagen
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q1261347
     value_label: Gerard
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q15635262
     value_label: Lars
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://larsgw.github.io/
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '103'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '105'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '98'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-4904-3269
   names:
   - name: Tooba Abbassi-Daloii
@@ -2675,38 +2711,38 @@
   - biodatafuse
   - biodatafuse-ui
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q56682938
     value_label: Amsterdam UMC
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q57190543
     value_label: Peter A.C. 't Hoen
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q59661580
     value_label: Silvère M van der Maarel
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0002-5231-0639
@@ -2737,31 +2773,31 @@
   - url: https://openalex.org/A5059989452
     source: https://openalex.org/A5059989452
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1068258
     value_label: University College Dublin
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q2253934
     value_label: Vladimir
 - id: https://orcid.org/0000-0002-5301-3142
@@ -2800,7 +2836,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q19845641
   - url: https://x.com/Chris_Evelo
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q19845641
   - url: https://www.facebook.com/chrisevelo
     label: Facebook username
@@ -2835,160 +2871,160 @@
   - url: https://openalex.org/A5075750072
     source: https://openalex.org/A5075750072
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q104188750
     value_label: life scientist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1622272
     value_label: university teacher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q482980
     value_label: author
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q55449596
     value_label: Maastricht Centre for Systems Biology
-  - equivalent:
-    - https://schema.org/award
+  - property: http://www.wikidata.org/entity/P166
     label: award received
-    property: http://www.wikidata.org/entity/P166
+    equivalent:
+    - https://schema.org/award
     value: http://www.wikidata.org/entity/Q27990536
     value_label: Agilent Technologies Thought Leader Award
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q31208672
     value_label: P.Th. Henderson
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845625
     value_label: Andra Waagmeester
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q27987764
     value_label: Martina Summer-Kutmon
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q28792013
     value_label: Anwesha Bohler
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q28865045
     value_label: Thomas Kelder
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q28865050
     value_label: Martijn P van Iersel
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q29998663
     value_label: Ryan Miller
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q40560523
     value_label: Elisa Cirillo
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q42369611
     value_label: Marvin Martens
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q43744369
     value_label: Denise Slenter
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q62383754
     value_label: Amadeo Muñoz Garcia
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q86442640
     value_label: Ammar Ammar
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '1957-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q19845754
     value_label: Evelo
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q15885228
     value_label: Theodorus
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q18194758
     value_label: Christoffel
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q21141858
     value_label: Anthonius
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '1869'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-6943-6887
   names:
   - name: Yasunori Yamamoto
@@ -3008,37 +3044,37 @@
   - url: https://cir.nii.ac.jp/crid/1420564276175229824
     label: CiNii Research ID
     source: http://www.wikidata.org/entity/Q59490274
-  - url: https://openalex.org/A5010680425
-    source: https://openalex.org/A5010680425
+  - url: https://openalex.org/A5063942302
+    source: https://openalex.org/A5063942302
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q11346475
     value_label: Database Division for Life Science
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q17
     value_label: Japan
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0002-7260-2129
@@ -3057,37 +3093,37 @@
   - url: https://openalex.org/A5022180345
     source: https://openalex.org/A5022180345
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1203864
     value_label: Leibniz Institute DSMZ-German Collection of Microorganisms and Cell Cultures
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q83356960
     value_label: Helmecke
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q2737173
     value_label: Julia
 - id: https://orcid.org/0000-0002-7449-1266
@@ -3101,7 +3137,7 @@
     source: https://orcid.org/0000-0002-7449-1266
   profiles:
   - url: https://x.com/jervenbolleman
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q56888653
   - url: https://dblp.org/pid/64%2F8909
     label: DBLP author ID
@@ -3112,35 +3148,35 @@
   - url: https://openalex.org/A5078283120
     source: https://openalex.org/A5078283120
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q3152521
     value_label: SIB Swiss Institute of Bioinformatics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '149'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '150'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-7683-0452
   names:
   - name: Yojana Gadiya
@@ -3189,77 +3225,77 @@
   contributes:
   - biodatafuse
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1026
     label: academic thesis
-    property: http://www.wikidata.org/entity/P1026
+    equivalent: []
     value: http://www.wikidata.org/entity/Q141100515
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q161057
     value_label: Fraunhofer Society
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q94505592
     value_label: Enveda
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q1451981
     value_label: Fraunhofer Institute for Algorithms and Scientific Computing
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q67200492
     value_label: Fraunhofer SCAI - Department of Bioinformatics
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q30002209
     value_label: Martin Hofmann-Apitius
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q43273712
     value_label: Diana Imhof
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P5008
     label: on focus list of Wikimedia project
-    property: http://www.wikidata.org/entity/P5008
+    equivalent: []
     value: http://www.wikidata.org/entity/Q87748614
     value_label: WikiProject COVID-19
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q152171
     value_label: University of Bonn
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q5444268
     value_label: Fergusson College
 - id: https://orcid.org/0000-0002-7699-8191
@@ -3281,7 +3317,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q27987764
   - url: https://x.com/mkutmon
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q27987764
   - url: https://www.researchgate.net/profile/Martina_Kutmon
     label: ResearchGate profile ID
@@ -3301,103 +3337,103 @@
   - url: https://openalex.org/A5062841937
     source: https://openalex.org/A5062841937
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1125292
     value_label: postdoctoral researcher
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q55449596
     value_label: Maastricht Centre for Systems Biology
-  - equivalent:
-    - https://schema.org/image
+  - property: http://www.wikidata.org/entity/P18
     label: image
-    property: http://www.wikidata.org/entity/P18
+    equivalent:
+    - https://schema.org/image
     value: http://commons.wikimedia.org/wiki/Special:FilePath/Martina-SummerKutmon.png
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845641
     value_label: Chris T. Evelo
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19851164
     value_label: Susan Coort
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q28792013
     value_label: Anwesha Bohler
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q40
     value_label: Austria
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q4963627
     value_label: Martina
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://www.maastrichtuniversity.nl/martina.kutmon
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '8'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0002-7770-620X
   names:
   - name: Friederike (Freddie) Ehrhart
@@ -3451,118 +3487,118 @@
   contributes:
   - enanomapper
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q104188750
     value_label: life scientist
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1167435
     value_label: Fraunhofer Institute for Biomedical Engineering
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q2594321
     value_label: Radboud University Medical Centre
     value_type: https://schema.org/Hospital
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q1860
     value_label: English
     value_type: https://schema.org/Language
-  - equivalent:
-    - https://schema.org/knowsLanguage
+  - property: http://www.wikidata.org/entity/P1412
     label: languages spoken, written or signed
-    property: http://www.wikidata.org/entity/P1412
+    equivalent:
+    - https://schema.org/knowsLanguage
     value: http://www.wikidata.org/entity/Q188
     value_label: German
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q183
     value_label: Germany
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q101267538
     value_label: Julius-Maximilians-Universität Würzburg Biozentrum
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1167435
     value_label: Fraunhofer Institute for Biomedical Engineering
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q37183532
     value_label: Ehrhart
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q18352956
     value_label: Friederike
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://www.maastrichtuniversity.nl/friederike.ehrhart
 - id: https://orcid.org/0000-0002-8399-8990
   names:
@@ -3582,7 +3618,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q86442640
   - url: https://x.com/ammar257ammar
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q86442640
   - url: https://orkg.org/resource/R135901
     label: ORKG ID
@@ -3592,56 +3628,56 @@
   contributes:
   - biodatafuse
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845641
     value_label: Chris T. Evelo
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q20895241
     value_label: Egon Willighagen
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q20000567
     value_label: Ammar
 - id: https://orcid.org/0000-0002-8607-9965
@@ -3663,34 +3699,34 @@
   - url: https://openalex.org/A5017246181
     source: https://openalex.org/A5017246181
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q1640726
     value_label: National Technical University of Athens
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
 - id: https://orcid.org/0000-0002-9077-5664
   names:
   - name: Ulrike Wittig
@@ -3717,60 +3753,67 @@
   - url: https://openalex.org/A5009119354
     source: https://openalex.org/A5009119354
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1555500
     value_label: Heidelberg Institute for Theoretical Studies
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q324206
     value_label: University Hospital Heidelberg
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q151510
     value_label: Heidelberg University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q154804
     value_label: Leipzig University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q21507845
     value_label: Wittig
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q18924997
     value_label: Ulrike
+  - property: http://www.wikidata.org/entity/P937
+    label: work location
+    equivalent:
+    - https://schema.org/itemLocation
+    - https://schema.org/location
+    value: http://www.wikidata.org/entity/Q2966
+    value_label: Heidelberg
 - id: https://orcid.org/0000-0002-9209-1266
   names:
   - name: Lucy Sinke
@@ -3787,30 +3830,30 @@
   - url: https://openalex.org/A5051819631
     source: https://openalex.org/A5051819631
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q156598
     value_label: Leiden University
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q13365715
     value_label: Lucy
 - id: https://orcid.org/0000-0002-9454-4783
@@ -3838,38 +3881,38 @@
   contributes:
   - enanomapper
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q16763977
     value_label: Laurent
 - id: https://orcid.org/0000-0003-0329-1977
@@ -3907,110 +3950,110 @@
   - aop-suite
   - vhp4safety-platform
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1622272
     value_label: university teacher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q3400985
     value_label: academic
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q756126
     value_label: Middle East Technical University
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - datatype: http://www.w3.org/1999/02/22-rdf-syntax-ns#langString
+  - property: http://www.wikidata.org/entity/P1559
+    label: name in native language
     equivalent:
     - https://schema.org/name
-    label: name in native language
-    language: tr
-    property: http://www.wikidata.org/entity/P1559
     value: Ozan Çınar
-  - equivalent:
+    language: tr
+    datatype: http://www.w3.org/1999/02/22-rdf-syntax-ns#langString
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q43
     value_label: Turkey
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '1986-01-01T00:00:00Z'
-  - equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P6104
     label: maintained by WikiProject
-    property: http://www.wikidata.org/entity/P6104
+    equivalent: []
     value: http://www.wikidata.org/entity/Q8487137
     value_label: WikiProject Mathematics
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q756126
     value_label: Middle East Technical University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q14702638
     value_label: Çınar
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q1536309
     value_label: Ozan
 - id: https://orcid.org/0000-0003-1062-5576
@@ -4044,30 +4087,30 @@
   - url: https://openalex.org/A5046703960
     source: https://openalex.org/A5046703960
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q1014886
     value_label: Burger
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q7996169
     value_label: Gerhard
 - id: https://orcid.org/0000-0003-1224-9690
@@ -4090,7 +4133,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q19851164
   - url: https://x.com/SusanCoort
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q19851164
   - url: https://dblp.org/pid/01%2F7107
     label: DBLP author ID
@@ -4107,100 +4150,100 @@
   - url: https://openalex.org/A5088503440
     source: https://openalex.org/A5088503440
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1026
     label: academic thesis
-    property: http://www.wikidata.org/entity/P1026
+    equivalent: []
     value: http://www.wikidata.org/entity/Q43747132
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q482980
     value_label: author
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q60739955
     value_label: healthcare scientist
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q43747758
     value_label: Jan F.C. Glatz
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845625
     value_label: Andra Waagmeester
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q27987764
     value_label: Martina Summer-Kutmon
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q40560523
     value_label: Elisa Cirillo
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q29999
     value_label: Kingdom of the Netherlands
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P5008
     label: on focus list of Wikimedia project
-    property: http://www.wikidata.org/entity/P5008
+    equivalent: []
     value: http://www.wikidata.org/entity/Q60687720
     value_label: gender gap on Dutch Wikipedia
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q19851075
     value_label: Coort
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q14936243
     value_label: Susan
 - id: https://orcid.org/0000-0003-1661-6304
@@ -4209,8 +4252,10 @@
     source: http://www.wikidata.org/entity/Q114718357
   same_as:
   - http://www.wikidata.org/entity/Q114718357
-  websites:
-  - url: https://fondufemittendorflab.vai.org/
+  - https://github.com/elissonnog
+  accounts:
+  - url: https://github.com/elissonnog
+    via: declared on ORCID record
     source: https://orcid.org/0000-0003-1661-6304
   profiles:
   - url: http://www.scopus.com/inward/authorDetails.url?authorID=57221544595&partnerID=MN8TOARS
@@ -4219,16 +4264,16 @@
   - url: https://openalex.org/A5041567966
     source: https://openalex.org/A5041567966
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0003-1781-5508
@@ -4247,16 +4292,16 @@
   - url: https://openalex.org/A5067900225
     source: https://openalex.org/A5067900225
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0003-2102-3626
@@ -4286,94 +4331,94 @@
   - url: https://openalex.org/A5048229400
     source: https://openalex.org/A5048229400
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1026
     label: academic thesis
-    property: http://www.wikidata.org/entity/P1026
+    equivalent: []
     value: http://www.wikidata.org/entity/Q127223057
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1622272
     value_label: university teacher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q55449596
     value_label: Maastricht Centre for Systems Biology
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q28747176
     value_label: Jos Kleinjans
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P185
     label: doctoral student
-    property: http://www.wikidata.org/entity/P185
+    equivalent: []
     value: http://www.wikidata.org/entity/Q88153803
     value_label: Julian Krauskopf
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P19
+    label: place of birth
+    equivalent:
     - https://schema.org/birthPlace
     - https://schema.org/itemLocation
     - https://schema.org/location
-    label: place of birth
-    property: http://www.wikidata.org/entity/P19
     value: http://www.wikidata.org/entity/Q4681121
     value_label: Goirle
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '1963-02-21T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q16871500
     value_label: Kok
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q7062902
     value_label: Theo
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://www.maastrichtuniversity.nl/tmcm-de-kok
 - id: https://orcid.org/0000-0003-2230-0840
   names:
@@ -4398,7 +4443,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q42369611
   - url: https://x.com/mmarvinm2
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q42369611
   - url: https://www.google.com/search?kgmid=%2Fg%2F11gcl1c4cs
     label: Google Knowledge Graph ID
@@ -4425,109 +4470,109 @@
   - vhp4safety-platform
   - bridgedb
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P1026
     label: academic thesis
-    property: http://www.wikidata.org/entity/P1026
+    equivalent: []
     value: http://www.wikidata.org/entity/Q124381797
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q19845641
     value_label: Chris T. Evelo
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P184
     label: doctoral advisor
-    property: http://www.wikidata.org/entity/P184
+    equivalent: []
     value: http://www.wikidata.org/entity/Q20895241
     value_label: Egon Willighagen
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1137652
     value_label: Maastricht University
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1144549
     value_label: Pierre and Marie Curie University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q2668892
     value_label: transnationale Universiteit Limburg
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q16876487
     value_label: Martens
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q16279095
     value_label: Marvin
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: https://cris.maastrichtuniversity.nl/en/persons/a7490e9a-a51d-48a6-ad0f-4e295a3fd29e
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '4'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '5'
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '6'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0003-2391-0384
   names:
   - name: Toshiaki Katayama
@@ -4553,41 +4598,41 @@
   - url: https://openalex.org/A5031153467
     source: https://openalex.org/A5031153467
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q11346475
     value_label: Database Division for Life Science
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P27
+    label: country of citizenship
+    equivalent:
     - https://schema.org/addressCountry
     - https://schema.org/isPartOf
     - https://schema.org/itemLocation
     - https://schema.org/location
     - https://schema.org/nationality
-    label: country of citizenship
-    property: http://www.wikidata.org/entity/P27
     value: http://www.wikidata.org/entity/Q17
     value_label: Japan
     value_type: https://schema.org/Country
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q336264
     value_label: Kyoto University
 - id: https://orcid.org/0000-0003-2760-7702
@@ -4615,38 +4660,38 @@
   - url: https://openalex.org/A5033016821
     source: https://openalex.org/A5033016821
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q1500915
     value_label: Joint Research Centre
     value_type: https://schema.org/GovernmentOrganization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q16671839
     value_label: Fourth Framework Programme
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q50035077
     value_label: Joint Research Centre, Ispra
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0003-2878-4049
@@ -4667,23 +4712,23 @@
   - url: https://openalex.org/A5049490324
     source: https://openalex.org/A5049490324
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q19845644
     value_label: Department of Bioinformatics - BiGCaT
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0003-2940-8926
@@ -4704,16 +4749,16 @@
   - url: https://openalex.org/A5045654542
     source: https://openalex.org/A5045654542
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0003-3213-4495
@@ -4743,34 +4788,34 @@
   contributes:
   - biodatafuse
   statements:
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q1891170
     value_label: semantic search
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P101
     label: field of work
-    property: http://www.wikidata.org/entity/P101
+    equivalent: []
     value: http://www.wikidata.org/entity/Q33002955
     value_label: knowledge graph
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q19845668
     value_label: CALIPHO
     value_type: https://schema.org/Organization
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0000-0003-4250-4584
@@ -4812,7 +4857,7 @@
     label: Google Scholar author ID
     source: http://www.wikidata.org/entity/Q28651697
   - url: https://x.com/iseult5
-    label: X (Twitter) username
+    label: X username
     source: http://www.wikidata.org/entity/Q28651697
   - url: https://www.google.com/search?kgmid=%2Fg%2F11dxhflvys
     label: Google Knowledge Graph ID
@@ -4850,100 +4895,100 @@
   - url: http://www.scopus.com/authid/detail.url?authorId=6603538848
     label: Scopus Author ID
     source: https://orcid.org/0000-0003-4250-4584
-  - url: https://openalex.org/A5157860614
-    source: https://openalex.org/A5157860614
+  - url: https://openalex.org/A5085054719
+    source: https://openalex.org/A5085054719
   statements:
-  - equivalent:
-    - https://schema.org/hasOccupation
+  - property: http://www.wikidata.org/entity/P106
     label: occupation
-    property: http://www.wikidata.org/entity/P106
+    equivalent:
+    - https://schema.org/hasOccupation
     value: http://www.wikidata.org/entity/Q1650915
     value_label: researcher
     value_type: https://schema.org/Occupation
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q218506
     value_label: Lund University
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P108
+    label: employer
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/worksFor
-    label: employer
-    property: http://www.wikidata.org/entity/P108
     value: http://www.wikidata.org/entity/Q223429
     value_label: University of Birmingham
     value_type: https://schema.org/EducationalOrganization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q223429
     value_label: University of Birmingham
     value_type: https://schema.org/EducationalOrganization
-  - equivalent:
-    - https://schema.org/award
+  - property: http://www.wikidata.org/entity/P166
     label: award received
-    property: http://www.wikidata.org/entity/P166
+    equivalent:
+    - https://schema.org/award
     value: http://www.wikidata.org/entity/Q18340034
     value_label: John Jeyes Award
-  - equivalent:
-    - https://schema.org/image
+  - property: http://www.wikidata.org/entity/P18
     label: image
-    property: http://www.wikidata.org/entity/P18
+    equivalent:
+    - https://schema.org/image
     value: http://commons.wikimedia.org/wiki/Special:FilePath/Iseult%20Lynch%20Jan%202020.jpg
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
-  - datatype: http://www.w3.org/2001/XMLSchema#string
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P373
     label: Commons category
-    property: http://www.wikidata.org/entity/P373
+    equivalent: []
     value: Iseult Lynch
-  - datatype: http://www.w3.org/2001/XMLSchema#dateTime
+    datatype: http://www.w3.org/2001/XMLSchema#string
+  - property: http://www.wikidata.org/entity/P569
+    label: date of birth
     equivalent:
     - https://schema.org/birthDate
     - https://schema.org/dateCreated
     - https://schema.org/startDate
     - https://schema.org/startTime
-    label: date of birth
-    property: http://www.wikidata.org/entity/P569
     value: '2000-01-01T00:00:00Z'
-  - equivalent:
+    datatype: http://www.w3.org/2001/XMLSchema#dateTime
+  - property: http://www.wikidata.org/entity/P69
+    label: educated at
+    equivalent:
     - https://schema.org/affiliation
     - https://schema.org/alumniOf
-    label: educated at
-    property: http://www.wikidata.org/entity/P69
     value: http://www.wikidata.org/entity/Q1068258
     value_label: University College Dublin
     value_type: https://schema.org/Organization
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P734
+    label: family name
+    equivalent:
     - https://schema.org/familyName
     - https://schema.org/name
-    label: family name
-    property: http://www.wikidata.org/entity/P734
     value: http://www.wikidata.org/entity/Q945123
     value_label: Lynch
-  - equivalent:
+  - property: http://www.wikidata.org/entity/P735
+    label: given name
+    equivalent:
     - https://schema.org/givenName
     - https://schema.org/name
-    label: given name
-    property: http://www.wikidata.org/entity/P735
     value: http://www.wikidata.org/entity/Q91802800
     value_label: Iseult
-  - equivalent:
-    - https://schema.org/url
+  - property: http://www.wikidata.org/entity/P856
     label: official website
-    property: http://www.wikidata.org/entity/P856
+    equivalent:
+    - https://schema.org/url
     value: http://www.birmingham.ac.uk/schools/gees/people/profile.aspx?ReferenceId=56477
-  - datatype: http://www.w3.org/2001/XMLSchema#decimal
-    equivalent: []
+  - property: http://www.wikidata.org/entity/P8687
     label: social media followers
-    property: http://www.wikidata.org/entity/P8687
+    equivalent: []
     value: '1761'
+    datatype: http://www.w3.org/2001/XMLSchema#decimal
 - id: https://orcid.org/0000-0003-4423-4370
   names:
   - name: Charles Tapley Hoyt
@@ -4995,22 +5040,22 @@
   contributes:
   - vhp4safety-platform
   statements:
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q1055186
     value_label: Netherlands National Institute for Public Health and the Environment
     value_type: https://schema.org/MedicalOrganization
-  - equivalent:
-    - https://schema.org/affiliation
+  - property: http://www.wikidata.org/entity/P1416
     label: affiliation
-    property: http://www.wikidata.org/entity/P1416
+    equivalent:
+    - https://schema.org/affiliation
     value: http://www.wikidata.org/entity/Q131790020
     value_label: Department of Translational Genomics
-  - equivalent: []
+  - property: http://www.wikidata.org/entity/P31
     label: instance of
-    property: http://www.wikidata.org/entity/P31
+    equivalent: []
     value: http://www.wikidata.org/entity/Q5
     value_label: human
 - id: https://orcid.org/0009-0007-1364-797X
