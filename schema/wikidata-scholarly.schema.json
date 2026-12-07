@@ -145,86 +145,6 @@
    },
    {
     "subject_class": "http://wikiba.se/ontology#Item",
-    "property_uri": "http://schema.org/description",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Item",
-    "property_label": "description",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Item",
-    "property_uri": "http://www.w3.org/2000/01/rdf-schema#label",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Item",
-    "property_label": "label",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Item",
-    "property_uri": "http://schema.org/dateModified",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Item",
-    "property_label": "dateModified",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Item",
-    "property_uri": "http://www.wikidata.org/prop/direct/P2093",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Item",
-    "property_label": "author name string",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Item",
     "property_uri": "http://www.wikidata.org/prop/direct/P356",
     "object_class": "Literal",
     "subject_binding": "type",
@@ -245,7 +165,7 @@
    },
    {
     "subject_class": "http://wikiba.se/ontology#Item",
-    "property_uri": "http://www.wikidata.org/prop/direct/P698",
+    "property_uri": "http://www.wikidata.org/prop/direct/P957",
     "object_class": "Literal",
     "subject_binding": "type",
     "object_binding": "type",
@@ -260,7 +180,7 @@
     "confidence": 1.0,
     "evidence_source": "mined",
     "subject_label": "Item",
-    "property_label": "PubMed publication ID",
+    "property_label": "ISBN-10",
     "object_label": "Literal"
    },
    {
@@ -305,6 +225,26 @@
    },
    {
     "subject_class": "http://wikiba.se/ontology#Item",
+    "property_uri": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Item",
+    "property_label": "label",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Item",
     "property_uri": "http://www.wikidata.org/prop/direct/P577",
     "object_class": "Literal",
     "subject_binding": "type",
@@ -325,7 +265,47 @@
    },
    {
     "subject_class": "http://wikiba.se/ontology#Item",
-    "property_uri": "http://www.wikidata.org/prop/direct/P957",
+    "property_uri": "http://schema.org/dateModified",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Item",
+    "property_label": "dateModified",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Item",
+    "property_uri": "http://schema.org/description",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Item",
+    "property_label": "description",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Item",
+    "property_uri": "http://www.wikidata.org/prop/direct/P2093",
     "object_class": "Literal",
     "subject_binding": "type",
     "object_binding": "type",
@@ -340,7 +320,27 @@
     "confidence": 1.0,
     "evidence_source": "mined",
     "subject_label": "Item",
-    "property_label": "ISBN-10",
+    "property_label": "author name string",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Item",
+    "property_uri": "http://www.wikidata.org/prop/direct/P698",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Item",
+    "property_label": "PubMed publication ID",
     "object_label": "Literal"
    },
    {
@@ -1585,126 +1585,6 @@
    },
    {
     "subject_class": "http://wikiba.se/ontology#BestRank",
-    "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "BestRank",
-    "property_label": "series ordinal",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Statement",
-    "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Statement",
-    "property_label": "series ordinal",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#BestRank",
-    "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "BestRank",
-    "property_label": "object of statement named as",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Statement",
-    "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Statement",
-    "property_label": "object of statement named as",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#BestRank",
-    "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "BestRank",
-    "property_label": "ORCID iD",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#Statement",
-    "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
-    "object_class": "Literal",
-    "subject_binding": "type",
-    "object_binding": "type",
-    "count": null,
-    "count_semantics": "unknown",
-    "graphs": null,
-    "datatype": "http://www.w3.org/2001/XMLSchema#string",
-    "blank_node_predicates": null,
-    "pattern_type": "datatype_property",
-    "distinct_subjects": null,
-    "distinct_objects": null,
-    "confidence": 1.0,
-    "evidence_source": "mined",
-    "subject_label": "Statement",
-    "property_label": "ORCID iD",
-    "object_label": "Literal"
-   },
-   {
-    "subject_class": "http://wikiba.se/ontology#BestRank",
     "property_uri": "http://www.wikidata.org/prop/qualifier/value-normalized/P496",
     "object_class": "Resource",
     "subject_binding": "type",
@@ -1862,6 +1742,126 @@
     "subject_label": "Statement",
     "property_label": "wasDerivedFrom",
     "object_label": "Resource"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#BestRank",
+    "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "BestRank",
+    "property_label": "series ordinal",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Statement",
+    "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Statement",
+    "property_label": "series ordinal",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#BestRank",
+    "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "BestRank",
+    "property_label": "object of statement named as",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Statement",
+    "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Statement",
+    "property_label": "object of statement named as",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#BestRank",
+    "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "BestRank",
+    "property_label": "ORCID iD",
+    "object_label": "Literal"
+   },
+   {
+    "subject_class": "http://wikiba.se/ontology#Statement",
+    "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
+    "object_class": "Literal",
+    "subject_binding": "type",
+    "object_binding": "type",
+    "count": null,
+    "count_semantics": "unknown",
+    "graphs": null,
+    "datatype": "http://www.w3.org/2001/XMLSchema#string",
+    "blank_node_predicates": null,
+    "pattern_type": "datatype_property",
+    "distinct_subjects": null,
+    "distinct_objects": null,
+    "confidence": 1.0,
+    "evidence_source": "mined",
+    "subject_label": "Statement",
+    "property_label": "ORCID iD",
+    "object_label": "Literal"
    }
   ],
   "raw_patterns": null,
@@ -2533,6 +2533,118 @@
     },
     {
      "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://www.wikidata.org/prop/direct/P356",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124306321",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "10.26481/DIS.20240116AW",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://www.wikidata.org/prop/direct/P957",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124306321",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "94-6473-361-6",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://www.wikidata.org/prop/direct/P1476",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124306321",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "Biological pathway abstractions: from two-dimensional drawings to multidimensional linked data",
+      "datatype": null,
+      "language": "en"
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://www.wikidata.org/prop/direct/P212",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124381797",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "978-94-6469-725-4",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://www.w3.org/2000/01/rdf-schema#label",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124381797",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "Adverse outcome pathways coming to life: exploring new ways to support risk assessments",
+      "datatype": null,
+      "language": "en"
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://www.wikidata.org/prop/direct/P577",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124306321",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "2024-01-16T00:00:00Z",
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
+     "property_uri": "http://schema.org/dateModified",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/Q124381797",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "2026-08-30T16:59:24Z",
+      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Item",
      "property_uri": "http://schema.org/description",
      "subject": {
       "kind": "uri",
@@ -2545,38 +2657,6 @@
       "value": "art\u00edculu cient\u00edficu",
       "datatype": null,
       "language": "ast"
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://www.w3.org/2000/01/rdf-schema#label",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q123631008",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "WikiPathways 2024: next generation pathway database",
-      "datatype": null,
-      "language": "en"
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://schema.org/dateModified",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q123631008",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "2025-09-29T00:39:23Z",
-      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-      "language": null
      }
     },
     {
@@ -2597,22 +2677,6 @@
     },
     {
      "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://www.wikidata.org/prop/direct/P356",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q123631008",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "10.1093/NAR/GKAD960",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
      "property_uri": "http://www.wikidata.org/prop/direct/P698",
      "subject": {
       "kind": "uri",
@@ -2623,70 +2687,6 @@
      "value": {
       "kind": "literal",
       "value": "37941138",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://www.wikidata.org/prop/direct/P1476",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q123631008",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "WikiPathways 2024: next generation pathway database",
-      "datatype": null,
-      "language": "en"
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://www.wikidata.org/prop/direct/P212",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q124306321",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "978-94-6473-361-7",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://www.wikidata.org/prop/direct/P577",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q123631008",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "2023-11-06T00:00:00Z",
-      "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Item",
-     "property_uri": "http://www.wikidata.org/prop/direct/P957",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/Q127223057",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "90-5278-050-1",
       "datatype": null,
       "language": null
      }
@@ -3685,102 +3685,6 @@
     },
     {
      "subject_class": "http://wikiba.se/ontology#BestRank",
-     "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/statement/Q123631008-585C9DEC-C20D-4A8F-BC64-05A26F103C3E",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "7",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Statement",
-     "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/statement/Q123631008-585C9DEC-C20D-4A8F-BC64-05A26F103C3E",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "7",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#BestRank",
-     "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/statement/Q123631008-9752C225-FDA4-4B2D-BA5B-2571F744E93F",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "Andra Waagmeester",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Statement",
-     "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/statement/Q123631008-9752C225-FDA4-4B2D-BA5B-2571F744E93F",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "Andra Waagmeester",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#BestRank",
-     "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/statement/Q123631008-C88ADE75-187D-496A-8978-CE40F0402AB3",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "0000-0003-2940-8926",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#Statement",
-     "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
-     "subject": {
-      "kind": "uri",
-      "value": "http://www.wikidata.org/entity/statement/Q123631008-C88ADE75-187D-496A-8978-CE40F0402AB3",
-      "datatype": null,
-      "language": null
-     },
-     "value": {
-      "kind": "literal",
-      "value": "0000-0003-2940-8926",
-      "datatype": null,
-      "language": null
-     }
-    },
-    {
-     "subject_class": "http://wikiba.se/ontology#BestRank",
      "property_uri": "http://www.wikidata.org/prop/qualifier/value-normalized/P496",
      "subject": {
       "kind": "uri",
@@ -3903,6 +3807,102 @@
      "value": {
       "kind": "uri",
       "value": "http://www.wikidata.org/reference/aa3d9652b5699717332fccd63647ee0a4a37a37c",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#BestRank",
+     "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/statement/Q123631008-585C9DEC-C20D-4A8F-BC64-05A26F103C3E",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "7",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Statement",
+     "property_uri": "http://www.wikidata.org/prop/qualifier/P1545",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/statement/Q123631008-585C9DEC-C20D-4A8F-BC64-05A26F103C3E",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "7",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#BestRank",
+     "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/statement/Q123631008-9752C225-FDA4-4B2D-BA5B-2571F744E93F",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "Andra Waagmeester",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Statement",
+     "property_uri": "http://www.wikidata.org/prop/qualifier/P1932",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/statement/Q123631008-9752C225-FDA4-4B2D-BA5B-2571F744E93F",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "Andra Waagmeester",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#BestRank",
+     "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/statement/Q123631008-C88ADE75-187D-496A-8978-CE40F0402AB3",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "0000-0003-2940-8926",
+      "datatype": null,
+      "language": null
+     }
+    },
+    {
+     "subject_class": "http://wikiba.se/ontology#Statement",
+     "property_uri": "http://www.wikidata.org/prop/qualifier/P496",
+     "subject": {
+      "kind": "uri",
+      "value": "http://www.wikidata.org/entity/statement/Q123631008-C88ADE75-187D-496A-8978-CE40F0402AB3",
+      "datatype": null,
+      "language": null
+     },
+     "value": {
+      "kind": "literal",
+      "value": "0000-0003-2940-8926",
       "datatype": null,
       "language": null
      }
@@ -3913,10 +3913,10 @@
   "class_hierarchy": {},
   "shapes": null,
   "about": {
-   "schema_id": "624e9fc4-636b-44f4-9571-28baad3dfb11",
+   "schema_id": "84f4148d-ed15-49ea-bd15-46e28cc3ba1f",
    "schema_version": "",
-   "snapshot_id": "https://w3id.org/rdfsolve/snapshot/wikidata-scholarly/2026-11-30T06%3A37%3A14.435716%2B00%3A00",
-   "retrieved_at": "2026-11-30T06:37:14.435716+00:00",
+   "snapshot_id": "https://w3id.org/rdfsolve/snapshot/wikidata-scholarly/2026-12-07T06%3A30%3A02.649930%2B00%3A00",
+   "retrieved_at": "2026-12-07T06:30:02.649930+00:00",
    "content_sha256": null,
    "snapshot_identity_basis": "retrieval_record",
    "dataset_name": "wikidata-scholarly",
@@ -3929,7 +3929,7 @@
    "discovered_graphs": null,
    "ontology_graph_uris": null,
    "generated_by": "rdfsolve 0.1.0",
-   "generated_at": "2026-11-30T06:38:36.200491+00:00",
+   "generated_at": "2026-12-07T06:30:31.835103+00:00",
    "strategy": "miner/wikibase-scope",
    "source_version": null,
    "source_version_iri": null,
@@ -3943,9 +3943,9 @@
    "description": null,
    "rdfsolve_version": "0.1.0",
    "qlever_version": null,
-   "started_at": "2026-11-30T06:37:14.435716+00:00",
-   "finished_at": "2026-11-30T06:38:36.200491+00:00",
-   "total_duration_s": 81.765,
+   "started_at": "2026-12-07T06:30:02.649930+00:00",
+   "finished_at": "2026-12-07T06:30:31.835103+00:00",
+   "total_duration_s": 29.185,
    "class_entity_counts": {},
    "class_entity_count_states": {},
    "pattern_count": 93,
